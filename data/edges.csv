@@ -1,0 +1,146 @@
+view,source_id,target_id,relation,references
+map,reed,koi,participant,K3 K4
+map,mz,koi,participant,K3 K4
+map,koi,bs,engineering call,K3 B16
+map,bs,dsg,same GitHub ID,B7 B8 B6
+map,reed,domain,website,I4 K6
+map,domain,x,links to,I4 I5
+map,domain,github,links to,I4 I1
+map,domain,sky,domain,I4 I6
+map,github,wiki,repository,R2 R4
+map,github,radiance,repository,R8 R9
+map,radiance,demo,published,R11 R12
+map,x,announce,Dec 20,X1
+map,announce,demo,follow-up,X2
+map,sky,demo,same URL,I8
+map,wiki,hrc,credits,R4
+map,announce,hrc,names method,X1
+people,mz,rcblog,author,K1 K2
+people,reed,rcblog,contributor,K1 K2
+people,reed,notes,author,B13
+people,mz,notes,input and review,B13
+people,mz,meet,named in title,B14
+people,reed,meet,named in title,B14 I4
+people,mz,koi,speaker,K3
+people,reed,koi,speaker,K3 B16
+people,koi,zen,later deposit,K4
+people,koi,bs,call,K3
+people,notes,bs,publisher,B13
+people,rcblog,bs,publisher,K1 K2
+people,reed,sitework,"former by Aug 7, 2025",K6 K7
+people,bs,q2,newsletter,K5
+people,q2,folk,demo,K5
+people,reed,folk,coauthor,I10 K5
+block,notes,handle,links to,B13
+block,handle,ytold,"Sep 28, 2026",B1 B2
+block,handle,ytnew,"Dec 20, 2026",B4
+block,ytold,dsg,current name,B3
+block,ytold,legacy,unlisted,B15 B16
+block,ytold,ytnew,planned archive,B5 B4
+block,dsg,bsinc,trade name,B6 B12
+block,orgname,ghold,"May 31, 2025",B7
+block,orgname,ghnew,"Dec 20, 2026",B10
+block,ghold,dsg,"Aug 25, 2026",B8 B9 B11
+block,mz,dsg,CV,B12
+accounts,reed,domain,website,I4 K6
+accounts,domain,github,2025 link,I4
+accounts,domain,sky,2025 link,I4 I6
+accounts,domain,x,2025 link,I4
+accounts,github,x,2023 link,I1 I2
+accounts,x,dom,ID 2858238545,I3
+accounts,x,qr,ID 2858238545,I5
+accounts,x,announce,ID 2858238545,X1
+accounts,sky,oldsky,Mar 31,I7
+accounts,sky,skyroot,01:30 UTC,I8 I9
+accounts,skyroot,demo,URL,I8
+accounts,announce,demo,URL in reply,X2
+accounts,github,radiance,code,R8 R11
+accounts,radiance,demo,GitHub Pages,R11
+tech,reed,folk,project,K5 I10
+tech,folk,april,Mar–Jul,R5 R6 R7
+tech,april,radiance,reported port,R8
+tech,radiance,demos,variant,R9 R10
+tech,demos,demo,deployment,R11 R12
+tech,github,wiki,repository,R2
+tech,wiki,rc,credits creator,R3
+tech,wiki,paper,credits all three,R4
+tech,paper,rc,cites,R1
+tech,announce,hrc,descendant,X1
+tech,announce,demo,code in reply,X2 X3
+tech,clarify,announce,quote 03:11,X4 X5
+tech,br,announce,reply 03:37,X6
+tech,br,wiki,links to,X6 R3
+tech,br,paper,links to,X6 R1
+tech,hrc,paper,described in,R1
+map,cdirect,br,reply,T2
+map,cx,cdirect,published,T2 C10
+cody,cody,pod,guest,C2 C3
+cody,cody,cgh,profile,C1
+cody,cgh,cx,links to,C1 C10
+cody,cgh,cword,2024–2025,C7 C8 C9
+cody,cgh,cwork,repository,C6 C12
+cody,cwork,rc,implements,C4 C6 C11
+cody,cx,rc,2025 demo,C5
+cody,cx,cdirect,03:41:35,T2 T4
+cody,cx,cthird,04:20:59,T3
+cody,cdirect,cfirst,quote,T1 T2
+cody,cfirst,paper,links to,T1 R1
+cody,cdirect,br,reply after 4m 21s,T2 X6
+cody,br,paper,links to,X6
+events,cody,pod,guest,C2 C3
+events,cody,cgh,profile name,C1
+events,cgh,cx,links to,C1 C10
+events,reed,sitework,former role,I11 K6
+events,reed,meet,2024,B14
+events,reed,ink,announcement,I12
+events,ink,session,recording,I13
+events,reed,session,demo,I13
+events,reed,goto,program,I14
+events,reed,jotb,talk,I15
+events,reed,domain,website,I4
+events,domain,x,links to,I4
+tech,radiance,baseline,source code,R13 R15
+tech,baseline,paper,"§§4.1–4.2, Eqs. 13, 21",R14 R1
+thread,p2134462444299014165,p2134462440645808482,reply,X7
+thread,p2134462446911807750,p2134462444299014165,reply,X7
+thread,p2134486833870553179,p2134462440645808482,quote,X7
+thread,p2134488993857519872,p2134486833870553179,reply,X7
+thread,p2134492454183207004,p2134462446911807750,reply,X7
+thread,p2134492454183207004,p2134486833870553179,quote,X7
+thread,p2134492708278350244,p2134486833870553179,reply,X7
+thread,p2134493298307801144,p2134462440645808482,reply,X7
+thread,p2134494067249631692,p2134492389205021019,reply,X7
+thread,p2134494394715672651,p2134493298307801144,reply,X7
+thread,p2134494394715672651,p2134494067249631692,quote,X7
+thread,p2134498121883193514,p2134462444299014165,reply,X7
+thread,p2134503243929764269,p2134494394715672651,reply,X7
+thread,p2134504310407123271,p2134503243929764269,reply,X7
+thread,p2134512826505187362,p2134493298307801144,reply,X7
+thread,p2134516103217066033,p2134486833870553179,reply,X7
+thread,p2134520216466166231,p2134493298307801144,reply,X7
+map,ent,radiance,PR #1 merged,E3 E4 E5
+contribution,github,wiki,first commit,R2 E2
+contribution,wiki,amit,listed by Sep 17,E2
+contribution,wiki,desmos,separate tool,E9
+contribution,amit,paper,cites,E1 R1
+contribution,ent,amit,owner ID 31631663,E1
+contribution,ent,raypr,opened,E4
+contribution,github,radiance,merged PR #1,E4
+contribution,raypr,radiance,contribution,E3
+contribution,raypr,moment,one new file,E5
+contribution,moment,digital,renamed Nov 6,E6 E7
+contribution,radiance,digital,visualizer,E7
+contribution,radiance,demos,added Nov 19,R9 E8
+contribution,demos,demo,deployment,R11 R12
+tech,ent,radiance,visualizer PR,E3 E4 E5
+tech,ent,amit,repository owner,E1
+tech,wiki,amit,lists,E2
+tech,amit,paper,cites,E1
+gitnames,entarchive,ent,ID 31631663,E10 E15
+gitnames,ent,amit,repository owner,E1
+gitnames,amit,rootamit,initial commit,E11
+gitnames,rootamit,gitname,unlinked author,E11 E14
+gitnames,rootamit,dep,dependency,E12
+gitnames,dep,ent,URL namespace,E12
+gitnames,amit,gitname,109 author fields,E13
+gitnames,ent,raypr,linked account,E4 E5 E13

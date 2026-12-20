@@ -1,0 +1,935 @@
+{
+  "B1": {
+    "date": "2025-03-01 04:23:08",
+    "title": "BlockScience · YouTube",
+    "note": "The exact URL with ?ref=blog.block.science returns this capture. Its channelMetadataRenderer lists BlockScience, @BlockScience and externalId UCPePNv3dJN--aKhFGOa0Rjg. Omitting the parameter returns a capture from a different day.",
+    "url": "https://web.archive.org/web/20250301042308/https://www.youtube.com/channel/UCPePNv3dJN--aKhFGOa0Rjg",
+    "files": [
+      "sources/ytoldexact.txt"
+    ]
+  },
+  "B2": {
+    "date": "2026-09-28 02:49:36",
+    "title": "@BlockScience before the handle changed",
+    "note": "The archived handle URL points to externalId UCPePNv3dJN--aKhFGOa0Rjg. The page links to videos GK5oRDTa72o and BmLm6aERWaI.",
+    "url": "https://web.archive.org/web/20260928024936/https://www.youtube.com/@BlockScience",
+    "files": [
+      "sources/ytnewarchsnap.txt"
+    ]
+  },
+  "B3": {
+    "date": "2019-04-29 → 2026-12-20",
+    "title": "The original channel today",
+    "note": "@DynamicalSystems · Dynamical Systems Group · UCPePNv3dJN--aKhFGOa0Rjg. The joinedDateText field reads “Joined Apr 29, 2019.” The Atom feed’s published field confirms that date.",
+    "url": "https://www.youtube.com/channel/UCPePNv3dJN--aKhFGOa0Rjg/about",
+    "files": [
+      "sources/ytoldabout.txt",
+      "sources/ytoldfeed.txt"
+    ]
+  },
+  "B4": {
+    "date": "2026-10-21 → 2026-12-20",
+    "title": "The newer channel today",
+    "note": "@BlockScience · UCYiRg6cyoosvkWxCdMVOzyw. YouTube says “Joined Oct 21, 2026.” The Atom feed gives 20:02:16 UTC. That dates the channel, not necessarily its acquisition of the handle. The videos page says “This channel doesn’t have any content.”",
+    "url": "https://www.youtube.com/channel/UCYiRg6cyoosvkWxCdMVOzyw/about",
+    "files": [
+      "sources/ytbynewid.txt",
+      "sources/ytnewfeed.txt",
+      "sources/ytnewvideos.txt"
+    ]
+  },
+  "B5": {
+    "date": "2026-12-02 03:12:09",
+    "title": "DSG announcement",
+    "note": "YouTube’s datePublished field gives December 1 at 19:12:09 UTC−08:00. The post is marked as edited, so the timestamp may predate some wording. The channel describes a change of trading name and says it plans to make earlier work available on @BlockScience.",
+    "url": "https://www.youtube.com/post/UgkxT_4m5yH1B3YJHh84HI1xCByEwz5RPFAb",
+    "files": [
+      "sources/ytchange.txt"
+    ]
+  },
+  "B6": {
+    "date": "2026-08-18 08:11:43",
+    "title": "Wayback · DSG privacy policy",
+    "note": "“Dynamical Systems Group, a trade name of Block Science, Inc., a Delaware corporation.” The page says April 16. The August capture independently establishes when that wording was visible. The document is the company’s policy, not a registry filing.",
+    "url": "https://web.archive.org/web/20260818081143/https://www.dynamicalsystemsgroup.com/privacy-policy",
+    "files": [
+      "sources/dsgpolicyoldsnap.txt"
+    ]
+  },
+  "B7": {
+    "date": "2025-05-31 18:42:31",
+    "title": "GitHub · BlockScience",
+    "note": "The archived HTML contains the metadata tag hovercard-subject-tag with the value organization:33696885.",
+    "url": "https://web.archive.org/web/20250531184231/https://github.com/BlockScience",
+    "files": [
+      "sources/blockoldsnap.txt"
+    ]
+  },
+  "B8": {
+    "date": "2026-08-25 06:28:52",
+    "title": "GitHub · DynamicalSystemsGroup",
+    "note": "The same organization:33696885 appears under the new name before the newer YouTube channel existed.",
+    "url": "https://web.archive.org/web/20260825062852/https://github.com/DynamicalSystemsGroup",
+    "files": [
+      "sources/blockarchghsnap.txt"
+    ]
+  },
+  "B9": {
+    "date": "2026-12-20",
+    "title": "GitHub · 33696885",
+    "note": "The API identifies this organization as DynamicalSystemsGroup and gives November 15, 2017 as its creation date.",
+    "url": "https://api.github.com/organizations/33696885",
+    "files": [
+      "sources/ghoriginal.txt"
+    ]
+  },
+  "B10": {
+    "date": "2026-12-20",
+    "title": "GitHub · 284992468",
+    "note": "The current BlockScience organization has a separate ID and a creation date of May 15, 2026. All 32 public repositories returned by the API also have that creation date. These records do not identify the administrators.",
+    "url": "https://api.github.com/organizations/284992468",
+    "files": [
+      "sources/ghnew.txt",
+      "sources/blockorgrepos.txt"
+    ]
+  },
+  "B11": {
+    "date": "2025-03-22 → 2026-12-20",
+    "title": "MSML repository history",
+    "note": "Archived as BlockScience/MSML, repository 642618370, owner 33696885. The former API URL now returns DynamicalSystemsGroup/MSML with the same repository and owner IDs.",
+    "url": "https://web.archive.org/web/20250322230744/https://github.com/BlockScience/MSML",
+    "files": [
+      "sources/ghmsmlsnap.txt",
+      "sources/repoDSG.txt"
+    ]
+  },
+  "B12": {
+    "date": "2026-11-13 07:06:10",
+    "title": "Michael Zargham’s CV · page 1",
+    "note": "“Dynamical Systems Group (formerly BlockScience).” The CV is dated October and was archived in November. The author is affiliated with the organization.",
+    "url": "https://web.archive.org/web/20261113070610/https://michael.zargham.org/cv.pdf",
+    "files": [
+      "sources/dsgcvtimesnap.pdf"
+    ]
+  },
+  "B13": {
+    "date": "2026-09-28 02:49:25",
+    "title": "BlockScience article",
+    "note": "The November 13, 2023 article credits Orion Reed and links to @OrionReedOne. Its HTML links to both the original YouTube channel ID and /@BlockScience. The live article URL returned HTTP 404 when checked.",
+    "url": "https://web.archive.org/web/20260928024925/https://blog.block.science/objects-as-reference-toward-robust-first-principles-of-digital-organization/",
+    "files": [
+      "sources/archiveblog.txt"
+    ]
+  },
+  "B14": {
+    "date": "2024-03-11",
+    "title": "NPC Day Denver",
+    "note": "The title names Michael Zargham and Orion Reed. The channel future primitive published the video. This documents public collaboration, not account permissions.",
+    "url": "https://www.youtube.com/watch?v=-q-kk-NMFbA",
+    "files": [
+      "sources/video--q-kk-NMFbA.txt"
+    ]
+  },
+  "B15": {
+    "date": "2026-12-20",
+    "title": "Workshop 1 · GDS & cadCAD",
+    "note": "This video ID appears in B2. The current videoDetails.channelId matches the original channel ID. The publisher is DSG, isUnlisted=true and playabilityStatus=OK. The video was accessible by direct link.",
+    "url": "https://www.youtube.com/watch?v=GK5oRDTa72o",
+    "files": [
+      "sources/watch-GK5oRDTa72o.txt",
+      "sources/video-GK5oRDTa72o.txt"
+    ]
+  },
+  "B16": {
+    "date": "2026-12-20",
+    "title": "KOI-net · Project Interlay",
+    "note": "This video ID appears in B2. The current videoDetails.channelId matches the original channel ID. The publisher is DSG, isUnlisted=true and playabilityStatus=OK. The video was accessible by direct link. The description credits Reed with presenting Project Interlay and dates the recording to February 2025. Part III begins at 34:01.",
+    "url": "https://www.youtube.com/watch?v=BmLm6aERWaI",
+    "files": [
+      "sources/watch-BmLm6aERWaI.txt",
+      "sources/video-BmLm6aERWaI.txt"
+    ]
+  },
+  "I1": {
+    "date": "2023-02-07",
+    "title": "GitHub → X",
+    "note": "The archived OrionReed profile shows GitHub ID 16704290 and a link to @OrionReedOne. The GitHub API still returns that pairing.",
+    "url": "https://web.archive.org/web/20230207004852/https://github.com/OrionReed",
+    "files": [
+      "sources/archiveGH.txt",
+      "sources/githubId.txt"
+    ]
+  },
+  "I2": {
+    "date": "2023-12-02",
+    "title": "Twitter archive · limited evidence",
+    "note": "The capture contains only a JavaScript shell. It does not show the profile text or identify anyone who accessed the account.",
+    "url": "https://web.archive.org/web/20231202223403/https://twitter.com/OrionReedOne",
+    "files": [
+      "sources/archiveX.txt"
+    ]
+  },
+  "I3": {
+    "date": "2024-04-29",
+    "title": "X · 2D canvases",
+    "note": "Future of Coding Weekly linked to this post in May 2024. The current FxTwitter response gives author.id 2858238545. X oEmbed also returned the post.",
+    "url": "https://x.com/OrionReedOne/status/1784871153787420920",
+    "files": [
+      "sources/1784871153787420920.json",
+      "sources/oldtweetembed.txt",
+      "sources/oldnews.txt"
+    ]
+  },
+  "I4": {
+    "date": "2025-08-07 07:07:43",
+    "title": "Archived personal website",
+    "note": "The site links to @OrionReedOne on Twitter, OrionReed on GitHub, orionreed.com on Bluesky, folkjs and the QR code post 1901383095648927881.",
+    "url": "https://web.archive.org/web/20250807070743/https://www.orionreed.com/",
+    "files": [
+      "sources/oldsite.txt"
+    ]
+  },
+  "I5": {
+    "date": "2025-03-16",
+    "title": "X · Folk Canvas",
+    "note": "The site in I4 links to this post. FxTwitter gives the same author ID, 2858238545, as for I3 and X1. Matching account IDs cannot identify the person at the keyboard.",
+    "url": "https://x.com/OrionReedOne/status/1901383095648927881",
+    "files": [
+      "sources/1901383095648927881.json"
+    ]
+  },
+  "I6": {
+    "date": "2025-06-19 → 2026-12-20",
+    "title": "Domain and Bluesky identity",
+    "note": "The PLC log has listed at://orionreed.com since June 19, 2025. The _atproto DNS TXT record and Bluesky resolve to the same decentralized identifier (DID). On December 18, 2026, verificationMethods changed, while the DID, alias and personal data server address stayed the same. The log does not say who made the change or why.",
+    "url": "https://plc.directory/did:plc:oywodarolrrjauku4e5bewwz/log/audit",
+    "files": [
+      "sources/skyhistory.txt",
+      "sources/dns.txt",
+      "sources/skydid.txt",
+      "sources/skyprof.txt"
+    ]
+  },
+  "I7": {
+    "date": "2026-03-31 23:08",
+    "title": "Bluesky · Radiance Cascades",
+    "note": "“I have been nerdsniped by radiance cascades.” The server’s indexedAt timestamp is in March.",
+    "url": "https://bsky.app/profile/orionreed.com/post/3mifca5hcgk2d",
+    "files": [
+      "sources/skyoldrecord.txt"
+    ]
+  },
+  "I8": {
+    "date": "2026-12-20 01:30:16",
+    "title": "Parallel Bluesky thread",
+    "note": "Bluesky indexed the same description, code example and demo URL about 4 minutes 20 seconds before the X announcement. The same people or software could operate both accounts.",
+    "url": "https://bsky.app/profile/orionreed.com/post/3n52urh6ptk2x",
+    "files": [
+      "sources/skyThread.txt",
+      "sources/imageSky.jpg"
+    ]
+  },
+  "I9": {
+    "date": "2026-12-20 03:12:28",
+    "title": "Bluesky clarification",
+    "note": "A separate post describes the work as an improvement to HRC. It quotes the original announcement.",
+    "url": "https://bsky.app/profile/orionreed.com/post/3n532ibgdfc2p",
+    "files": [
+      "sources/skyquotes.txt"
+    ]
+  },
+  "I10": {
+    "date": "2024 → 2025",
+    "title": "Spatial Canvases and Folk",
+    "note": "The Causal Islands LA schedule lists Orion Reed. Luma links to the same X and GitHub profiles. Live Programming in Hostile Territory credits Chris Shank and Orion Reed.",
+    "url": "https://web.archive.org/web/20240713183539/https://schedule.fission.codes/causal-islands-losangeles-2024/talk/BFFYFU/",
+    "files": [
+      "sources/archivesp.txt",
+      "sources/event.txt",
+      "sources/live.txt"
+    ]
+  },
+  "R1": {
+    "date": "2025-05-04",
+    "title": "Holographic Radiance Cascades paper",
+    "note": "Rouli Freeman, Alexander Sannikov and Adrian Margel describe HRC as a variant of Radiance Cascades. They cite Sannikov’s 2023 work, describe the merge-up and merge-down passes and discuss why cost is independent of the number of lights.",
+    "url": "https://arxiv.org/abs/2505.02041",
+    "files": [
+      "sources/paper.txt",
+      "sources/paperpdf.pdf"
+    ]
+  },
+  "R2": {
+    "date": "2026-03-25",
+    "title": "Wiki · first commit",
+    "note": "The initial commit, d43cd1d, already names all three HRC authors and links to arXiv. A Git timestamp alone does not establish when the file became public. See R4 for an independent capture.",
+    "url": "https://github.com/OrionReed/radiance-wiki/blob/d43cd1d92fe9c435f2894892a71ac846bed0477c/content/papers/holographic-rc.md",
+    "files": [
+      "sources/wikihrc0.txt",
+      "sources/wikicommit.txt",
+      "sources/wiki.txt"
+    ]
+  },
+  "R3": {
+    "date": "2026-09-17 21:28:07",
+    "title": "Wayback · original Radiance Cascades",
+    "note": "The homepage credits Alexander Sannikov with creating RC and links to OrionReed/radiance-wiki and the page for the original paper, captured at 21:28:23 UTC.",
+    "url": "https://web.archive.org/web/20260917212807/https://radiance.wiki/",
+    "files": [
+      "sources/ww2.txt",
+      "sources/ww6snap.txt"
+    ]
+  },
+  "R4": {
+    "date": "2026-09-17 21:28:25",
+    "title": "Wayback · HRC authors",
+    "note": "This capture predates the December discussion. It lists all three authors, links to arXiv:2505.02041 and points to OrionReed/radiance-wiki via “Edit this page.” It does not establish that the X announcement linked to the paper.",
+    "url": "https://web.archive.org/web/20260917212825/https://radiance.wiki/papers/holographic-rc",
+    "files": [
+      "sources/ww5snap.txt"
+    ]
+  },
+  "R5": {
+    "date": "2025-01-05 → 2026-03-27",
+    "title": "Folk · repository history",
+    "note": "OrionReed opened PR #22 in January 2025. It was not merged. The base commit is an ancestor of 7bb8d5d, which GitHub Compare reports as 539 commits ahead. The former folk-canvas/folk-canvas and current folk-js/folkjs paths resolve to repository 840592512. Both forks in the Gist point to that ID.",
+    "url": "https://github.com/folk-js/folkjs/compare/853d332604c5457a6aabef604df8560e1e24a23c...7bb8d5d41d5c25b4a90ea4c4455d6bc4eccc8535",
+    "files": [
+      "sources/folkpr.txt",
+      "sources/oldfolkurl.txt",
+      "sources/fork.txt",
+      "sources/fork2.txt",
+      "sources/compare.txt"
+    ]
+  },
+  "R6": {
+    "date": "2026-03-27",
+    "title": "Folk · “init”",
+    "note": "Commit 7bb8d5d has a parent, 9f73d92. It adds the HRC component, a wrapper and an HTML demo. It is not the first commit in the repository. GitHub associates it with user ID 16704290.",
+    "url": "https://github.com/folk-js/folkjs/commit/7bb8d5d41d5c25b4a90ea4c4455d6bc4eccc8535",
+    "files": [
+      "sources/githubfolk.txt",
+      "sources/folkRCpath.txt"
+    ]
+  },
+  "R7": {
+    "date": "2026-07-12 02:57:29",
+    "title": "Wayback · Folk HRC",
+    "note": "The archived Holographic Radiance Cascade page includes path tracing and a “PT vs HRC diff” mode. It documents HRC in July, not the later Reciprocal HRC variant.",
+    "url": "https://web.archive.org/web/20260712025729/https://folkjs.org/demos/shaders/holographic-rc.html",
+    "files": [
+      "sources/wwfolkrc.txt"
+    ]
+  },
+  "R8": {
+    "date": "2026-11-01",
+    "title": "The separate radiance repository",
+    "note": "Commit 80d1322 explicitly says “ported from folkjs.” The GitHub API dates the repository to November 1 and returned 32 commits through December 14.",
+    "url": "https://github.com/OrionReed/radiance/commit/80d13221b15499031e0b859602d60aae643da3a7#diff-bc37d034bad564583790a46f19d807abfe519c5671395fd494d8cce506c42947",
+    "files": [
+      "sources/c2.txt",
+      "sources/repo.txt",
+      "sources/commits.txt"
+    ]
+  },
+  "R9": {
+    "date": "2026-11-19",
+    "title": "Reciprocal HRC source code",
+    "note": "Commit 49f1060 adds site/reciprocal-hrc. The date comes from Git. GitHub also recorded a successful deployment of a later revision on November 24.",
+    "url": "https://github.com/OrionReed/radiance/commit/49f1060b9372a6aab2b06f9a0187f7ed543c83ef",
+    "files": [
+      "sources/rhrccommit.txt"
+    ]
+  },
+  "R10": {
+    "date": "2026-11-24",
+    "title": "Review of the ac2ee1f diff",
+    "note": "The line linked from the Gist shortens the baseline HRC description but retains “HRC as in the paper.” Neither version of that line names any authors. The same commit also shortened the Reciprocal HRC description.",
+    "url": "https://github.com/OrionReed/radiance/commit/ac2ee1f#diff-88856926ea2328bc96bac70605e189cd3e1b7f699b9984ac2f000bc635f2dba3L7",
+    "files": [
+      "sources/c1.txt",
+      "sources/deploynov.txt"
+    ]
+  },
+  "R11": {
+    "date": "2026-12-13 → 2026-12-14",
+    "title": "Implementation and deployment",
+    "note": "Commit 3db482a is titled “simpler/faster rhrc.” GitHub recorded a successful deployment of ca8ecd6 on December 14 at 18:20:42 UTC. The rhrc.ts file implements forward and adjoint passes. The reviewed text files in this revision contained neither the HRC authors’ surnames nor 2505.02041.",
+    "url": "https://github.com/OrionReed/radiance/blob/ca8ecd6d203dbd2095f4453369e1b38b282c8fd6/site/reciprocal-hrc/rhrc.ts",
+    "files": [
+      "sources/rcsitegit.txt",
+      "sources/rhrcsimple.txt",
+      "sources/rcdeploy.txt",
+      "sources/deploylatest.txt",
+      "sources/radiance.zip"
+    ]
+  },
+  "R12": {
+    "date": "2026-12-20 01:31:08",
+    "title": "Wayback · Reciprocal HRC demo",
+    "note": "This HTML capture falls between the Bluesky and X announcements. It describes the energy formulation and transposed pass, mentioning HRC without a bibliography. The capture records the explanation, not a performance benchmark.",
+    "url": "https://web.archive.org/web/20261220013108/https://orionreed.github.io/radiance/reciprocal-hrc/",
+    "files": [
+      "sources/wwdemo.txt"
+    ]
+  },
+  "K1": {
+    "date": "2023-09-01",
+    "title": "A Language for Knowledge Networks",
+    "note": "Zargham and Ben-Meir thank Reed and colleagues for developing the software. Archived May 14, 2026.",
+    "url": "https://web.archive.org/web/20260514072848/https://blog.block.science/a-language-for-knowledge-networks/",
+    "files": [
+      "sources/koi1snap.txt"
+    ]
+  },
+  "K2": {
+    "date": "2024-01-09",
+    "title": "Knowledge Networks and the Politics of Protocols",
+    "note": "Zargham is a coauthor. Reed is credited under “inputs from.” Archived June 9, 2026.",
+    "url": "https://web.archive.org/web/20260609183432/https://blog.block.science/knowledge-networks-and-the-politics-of-protocols/",
+    "files": [
+      "sources/koi2snap.txt"
+    ]
+  },
+  "K3": {
+    "date": "2025-02 → 2025-03-25",
+    "title": "KOI-net × Project Interlay",
+    "note": "The team recorded the engineering call in February and published the write-up in March. Section 4, “Designing Adaptive Systems,” quotes Orion Reed on system behavior, followed by Michael Zargham’s response. Archived April 22, 2026. The Project Interlay section of video B16 begins at 34:01.",
+    "url": "https://web.archive.org/web/20260422090131/https://blog.block.science/koi-network-protocol-project-interlay/",
+    "files": [
+      "sources/koi0snap.txt"
+    ]
+  },
+  "K4": {
+    "date": "2025-03-25 / 2026-09-15",
+    "title": "Zenodo · KOI Network Protocol & Interlay",
+    "note": "Luke Miller, Orion Reed and Michael Zargham. This version lists March 25, 2025 as publication_date and September 15, 2026 as created. Other DataCite records with this title also give 2025 as the publication year. The deposit does not document a new meeting in 2026.",
+    "url": "https://zenodo.org/records/20435741",
+    "files": [
+      "sources/zenodo.txt",
+      "sources/datacite.txt",
+      "sources/datacitepair.txt"
+    ]
+  },
+  "K5": {
+    "date": "2025-07-03",
+    "title": "BlockScience newsletter",
+    "note": "The newsletter describes Reed as a fellow and mentions his work with Chris Shank on Folk JS. Mentioning Zargham in the same issue does not establish a collaboration. Archived August 15, 2026.",
+    "url": "https://web.archive.org/web/20260815103405/https://blog.block.science/q2-newsletter-2025/",
+    "files": [
+      "sources/koi3snap.txt"
+    ]
+  },
+  "K6": {
+    "date": "2025-08-07",
+    "title": "Employment history on Reed’s site",
+    "note": "“Previously a senior researcher at Block Science.” By this capture, the site described that role in the past tense and linked to the Denver video. It does not give a precise departure date or rule out later collaboration.",
+    "url": "https://web.archive.org/web/20250807070743/https://www.orionreed.com/",
+    "files": [
+      "sources/oldsite.txt",
+      "sources/site.txt"
+    ]
+  },
+  "K7": {
+    "date": "2026-12-20",
+    "title": "Search for later collaborations",
+    "note": "GitHub returned no results for org:DynamicalSystemsGroup author:OrionReed author-date:>2025-12-31. DataCite returned versions of one 2025 work for the two names. These searches cover only public indexes and the spellings used. They reveal nothing about private contact.",
+    "url": "https://api.github.com/search/commits?q=org%3ADynamicalSystemsGroup+author%3AOrionReed+author-date%3A%3E2025-12-31",
+    "files": [
+      "sources/s2026.txt",
+      "sources/scommits.txt",
+      "sources/datacitepair.txt"
+    ]
+  },
+  "G": {
+    "date": "2026-12-20",
+    "title": "Original Gist · 103 lines, 98 unique URLs",
+    "note": "The list records research activity. Two URLs appearing together do not establish a relationship. Tab timestamps describe browser activity.",
+    "url": "https://gist.github.com/konovalov-nk/3cd5917894c3fd9bbe24a1a27cd4c880/6276d8946125d0a85fac2647ef5e74f676c8207e",
+    "files": [
+      "sources/gist.txt"
+    ]
+  },
+  "I11": {
+    "date": "2025-07-04",
+    "title": "Move to independent research",
+    "note": "The orionreed.com account announced a move to full-time independent research after working at Websim and spending about five years at BlockScience. This is a public statement, not an employment record.",
+    "url": "https://bsky.app/profile/orionreed.com/post/3lt5jj4hfjc2j",
+    "files": [
+      "sources/orionskyleave.txt"
+    ]
+  },
+  "I12": {
+    "date": "2025-12-19",
+    "title": "Ink & Switch",
+    "note": "The account announced that Reed had joined Ink & Switch. A website commit dated November 25, 2025 states the same affiliation. Both records come from the same public identity.",
+    "url": "https://bsky.app/profile/orionreed.com/post/3maecyolcrc2y",
+    "files": [
+      "sources/orionskyink.txt",
+      "sources/oriGHat.txt"
+    ]
+  },
+  "I13": {
+    "date": "2026-08-31 UTC",
+    "title": "Ink & Switch · Introducing Patchwork-26",
+    "note": "The organizers list Orion Reed as a demo presenter in this recording from Local First Conf 2026 in Berlin. The date shown is the video publication date in UTC, not the presentation date.",
+    "url": "https://www.youtube.com/watch?v=4UxGijnuXEs",
+    "files": [
+      "sources/oriontalk.txt",
+      "sources/orionink.txt"
+    ]
+  },
+  "I14": {
+    "date": "2026-10-02",
+    "title": "GOTO Copenhagen · Software Is Not Soft",
+    "note": "The conference site lists Orion Reed, Ink & Switch and a talk on October 2, 2026. A conference program cannot establish who wrote a particular X post.",
+    "url": "https://gotocph.com/2026/speakers/4414/orion-reed",
+    "files": [
+      "sources/oriongoto.txt"
+    ]
+  },
+  "I15": {
+    "date": "2025-06-02",
+    "title": "J On The Beach",
+    "note": "The conference channel published User Agency in Other People’s Websites under Orion Reed’s name.",
+    "url": "https://www.youtube.com/watch?v=OOAggzzTu_o",
+    "files": [
+      "sources/orionjotb.txt"
+    ]
+  },
+  "C1": {
+    "date": "2024-03-02 02:40:38",
+    "title": "GitHub CodyJasonBennett → X",
+    "note": "The archived profile with ID 23324155 links to @Cody_J_Bennett. GitHub’s current API response for that ID points to @CodyBennett. The history of the X account was checked separately.",
+    "url": "https://web.archive.org/web/20240302024038/https://github.com/CodyJasonBennett",
+    "files": [
+      "sources/codyarchivesnap.txt",
+      "sources/codyGH.txt"
+    ]
+  },
+  "C2": {
+    "date": "2024-09-24",
+    "title": "Callstack · How to Get Started With 3D in React",
+    "note": "The chapter at 00:42 introduces the guests, including Cody Bennett. The podcast documents professional activity but cannot identify who sent a reply in 2026.",
+    "url": "https://www.youtube.com/watch?v=Olh_sE0BL1s&t=42s",
+    "files": [
+      "sources/codcastvideo.txt",
+      "sources/codcast.txt"
+    ]
+  },
+  "C3": {
+    "date": "2025-02-06 16:49:44",
+    "title": "Wayback · Callstack",
+    "note": "The archived episode page lists Cody Bennett as a guest and links to the same video, Olh_sE0BL1s.",
+    "url": "https://web.archive.org/web/20250206164944/https://www.callstack.com/podcasts/how-to-get-started-with-3d-in-react",
+    "files": [
+      "sources/codcastoldsnap.txt"
+    ]
+  },
+  "C4": {
+    "date": "2024-11-03",
+    "title": "three.js · link to the original work",
+    "note": "CodyJasonBennett recommends reading Radiance Cascades and links directly to Raikiri/RadianceCascadesPaper.",
+    "url": "https://github.com/mrdoob/three.js/issues/29779#issuecomment-2453275774",
+    "files": [
+      "sources/codycomments29779.txt"
+    ]
+  },
+  "C5": {
+    "date": "2025-02-02",
+    "title": "X · 2D Radiance Cascades",
+    "note": "“Volumetric global illumination in 2D with Radiance Cascades.” X oEmbed returns @CodyBennett for a URL using the former handle. FxTwitter reports the same author.id as for the December reply: 1385230127357841411.",
+    "url": "https://x.com/CodyBennett/status/1886160714730995881",
+    "files": [
+      "sources/codyoldembed.txt",
+      "sources/codyold.txt"
+    ]
+  },
+  "C6": {
+    "date": "2026-01-08 00:26:07",
+    "title": "Wayback · three-rc",
+    "note": "The archived README cites the original work by title and names Alexander Sannikov. The repository dates to June 2025. It documents experience with RC but does not substantiate every claim about HRC variants.",
+    "url": "https://web.archive.org/web/20260108002607/https://github.com/CodyJasonBennett/three-rc",
+    "files": [
+      "sources/codyrcsnap.txt",
+      "sources/codyrcgit.txt",
+      "sources/codyrcmd.txt"
+    ]
+  },
+  "C7": {
+    "date": "2024-03-05",
+    "title": "“Misinformed” on GitHub · 1",
+    "note": "“This is misinformed; none of those points are inherently true.”",
+    "url": "https://github.com/pmndrs/react-postprocessing/issues/263#issuecomment-1978412733",
+    "files": [
+      "sources/codycomments263.txt"
+    ]
+  },
+  "C8": {
+    "date": "2024-09-13",
+    "title": "“Misinformed” on GitHub · 2",
+    "note": "“…but it’s misinformed. No action is needed here.”",
+    "url": "https://github.com/pmndrs/react-three-fiber/issues/3353#issuecomment-2349185589",
+    "files": [
+      "sources/codycomments3353.txt"
+    ]
+  },
+  "C9": {
+    "date": "2025-07-14",
+    "title": "“Misinformed” on GitHub · 3",
+    "note": "“This is misinformed. Read the above; it does more than reverse the depth range.” These three examples came from a keyword search. They do not measure frequency or identify a writer.",
+    "url": "https://github.com/mrdoob/three.js/pull/31391#issuecomment-3067500091",
+    "files": [
+      "sources/codycomments31391.txt",
+      "sources/codyghmis.txt"
+    ]
+  },
+  "C10": {
+    "date": "2023-03-06 → 2026-12-20",
+    "title": "X account ID history",
+    "note": "FxTwitter gives the same ID for posts 1632674026408558592, 1802173939583463676, 1886160714730995881 and the three December replies. X oEmbed confirmed the links and display name. The numeric ID comes from FxTwitter.",
+    "url": "https://x.com/CodyBennett/status/1632674026408558592",
+    "files": [
+      "sources/cod23.txt",
+      "sources/cody23embed.txt",
+      "sources/cod24.txt",
+      "sources/cody24embed.txt"
+    ]
+  },
+  "C11": {
+    "date": "2026-06-22",
+    "title": "Radiance Cascades discussion in tinybvh",
+    "note": "In a comment about optimizing ray tracing, CodyJasonBennett discusses work with Radiance Cascades six months before the announcement.",
+    "url": "https://github.com/jbikker/tinybvh/pull/265#issuecomment-4765725122",
+    "files": [
+      "sources/codycomments265.txt"
+    ]
+  },
+  "C12": {
+    "date": "2026-12-20",
+    "title": "Scope of the interaction search",
+    "note": "GitHub Issues returned no comments by CodyJasonBennett in OrionReed/radiance or radiance-wiki, or by OrionReed in three-rc. Two author/commenter searches also returned no results. These searches do not cover follows, private conversations or every form of interaction.",
+    "url": "https://github.com/search?q=commenter%3ACodyJasonBennett+repo%3AOrionReed%2Fradiance&type=issues",
+    "files": [
+      "sources/corigithub.txt",
+      "sources/orixthree.txt",
+      "sources/orixwiki.txt",
+      "sources/codyXori.txt",
+      "sources/oriXcody.txt"
+    ]
+  },
+  "R13": {
+    "date": "2026-11-19 → 2026-11-24",
+    "title": "History of “HRC as in the paper”",
+    "note": "A comparison of six versions of site/hrc/index.html shows the phrase in 49f1060 on November 19. On November 24, ac2ee1f retained it while shortening the rest of the description.",
+    "url": "https://github.com/OrionReed/radiance/blob/49f1060b9372a6aab2b06f9a0187f7ed543c83ef/site/hrc/index.html#L7",
+    "files": [
+      "sources/ghhrchistory.txt",
+      "sources/H-17274839.txt",
+      "sources/H-ac2ee1fb.txt",
+      "sources/H-49f1060b.txt",
+      "sources/H-fd73cacd.txt",
+      "sources/H-dbbfe32a.txt",
+      "sources/H-6496877d.txt"
+    ]
+  },
+  "R14": {
+    "date": "2026-12-14",
+    "title": "Technical references in the HRC baseline",
+    "note": "In site/hrc/hrc.ts, lines 400–401 cite §4.2, Algorithm 1 and Equation 4. Line 519 cites §4.1, line 609 cites §4.2, line 1029 cites Equation 13 and line 1624 cites Equation 21. The numbering and notation match R1. These comments document the baseline, not a full bibliography or proof of copying.",
+    "url": "https://github.com/OrionReed/radiance/blob/ca8ecd6d203dbd2095f4453369e1b38b282c8fd6/site/hrc/hrc.ts#L400-L401",
+    "files": [
+      "sources/H-sourceHRC.txt"
+    ]
+  },
+  "R15": {
+    "date": "2026-12-14",
+    "title": "What “exact reference” means",
+    "note": "Line 2341 of hrc.ts says “Exact reference (deterministic angular quadrature, bounces off).” The menu in site/hrc/index.html:581–584 offers path tracing, exact results and differences. Here “reference” means a numerical baseline for comparison.",
+    "url": "https://github.com/OrionReed/radiance/blob/ca8ecd6d203dbd2095f4453369e1b38b282c8fd6/site/hrc/hrc.ts#L2341",
+    "files": [
+      "sources/H-sourceHRC.txt",
+      "sources/H-17274839.txt"
+    ]
+  },
+  "X1": {
+    "date": "2026-12-20 01:34:36.901",
+    "title": "X · Announcement",
+    "note": "I discovered a new algorithm for real-time 2D global illumination.  \n\nA close descendant of Holographic Radiance Cascades, so it runs in constant time regardless of the number of lights, occluders or volumetrics.  \n\nState of the art AFAIK. And simpler, at 25 lines of code\n\n(1/N)",
+    "url": "https://x.com/OrionReedOne/status/2134462440645808482",
+    "files": [
+      "sources/2134462440645808482.json",
+      "sources/embed2134462440645808482.txt"
+    ]
+  },
+  "X2": {
+    "date": "2026-12-20 01:34:37.772",
+    "title": "X · Code and demo",
+    "note": "One thing I discovered about \"Reciprocal HRC\", is that you can use reverse-mode AD to do the entire downward pass. \n\nHere's the whole CPU implementation for binary opacity.  \n\nYou can play with it here, though this is a test environment and not much fun  https://orionreed.github.io/radiance/reciprocal-hrc/",
+    "url": "https://x.com/OrionReedOne/status/2134462444299014165",
+    "files": [
+      "sources/2134462444299014165.json",
+      "sources/embed2134462444299014165.txt"
+    ]
+  },
+  "X3": {
+    "date": "2026-12-20 01:34:38.395",
+    "title": "X · Method properties",
+    "note": "It has many qualities that are interesting and useful, like being positive semi-definite, reciprocal, the up/down passes are exact transposes of each other (which is why it became so simple) and the energy formulation opens some doors... But it's 1am and I need to pack, so.....",
+    "url": "https://x.com/OrionReedOne/status/2134462446911807750",
+    "files": [
+      "sources/2134462446911807750.json",
+      "sources/embed2134462446911807750.txt"
+    ]
+  },
+  "X4": {
+    "date": "2026-12-20 03:11:32.699",
+    "title": "X · Clarification",
+    "note": "I should add, HRC is an amazing algorithm already, this just improves on it. In many of these clips you wouldn’t see a big difference. R-HRC removes classes of artefacts, improves accuracy, and is simpler.",
+    "url": "https://x.com/OrionReedOne/status/2134486833870553179",
+    "files": [
+      "sources/2134486833870553179.json",
+      "sources/embed2134486833870553179.txt"
+    ]
+  },
+  "X5": {
+    "date": "2026-12-20 03:33:52.686",
+    "title": "X · Link to the clarification",
+    "note": "https://x.com/orionreedone/status/2134486833870553179",
+    "url": "https://x.com/OrionReedOne/status/2134492454183207004",
+    "files": [
+      "sources/2134492454183207004.json",
+      "sources/embed2134492454183207004.txt"
+    ]
+  },
+  "X6": {
+    "date": "2026-12-20 03:37:13.941",
+    "title": "X · reply by @br11k_dev",
+    "note": "The reply asks for credit for the original authors and links to radiance.wiki and the HRC paper.",
+    "url": "https://x.com/br11k_dev/status/2134493298307801144",
+    "files": [
+      "sources/2134493298307801144.json"
+    ]
+  },
+  "X7": {
+    "date": "2026-12-20",
+    "title": "X · conversation view",
+    "note": "Public X markup retrieved through Jina Reader includes only the visible branches. Reply and quote relationships were checked against FxTwitter’s replying_to_status and quote fields. The five posts by @OrionReedOne were also checked through X oEmbed.",
+    "url": "https://r.jina.ai/https://x.com/OrionReedOne/status/2134462440645808482",
+    "files": [
+      "sources/jxhtml.txt",
+      "sources/juser.txt",
+      "sources/jchris.txt",
+      "sources/html2134486833870553179.txt",
+      "sources/html2134462444299014165.txt"
+    ]
+  },
+  "T1": {
+    "date": "2026-12-20 03:40:17.271",
+    "title": "X · @CodyBennett",
+    "note": "Reply to @yunqalus. The parent post, ID 2134492389205021019, was unavailable. This leaves the meaning of “the mentioned paper” uncertain. The reply itself links to 2505.02041.",
+    "url": "https://x.com/CodyBennett/status/2134494067249631692",
+    "files": [
+      "sources/2134494067249631692.json",
+      "sources/codyembed1.txt"
+    ]
+  },
+  "T2": {
+    "date": "2026-12-20 03:41:35.345",
+    "title": "X · @CodyBennett",
+    "note": "Direct reply to @br11k_dev quoting T1. It appeared 261.404 seconds after X6 and 78.074 seconds after T1. The text does not specify which claim “misinformed” refers to.",
+    "url": "https://x.com/CodyBennett/status/2134494394715672651",
+    "files": [
+      "sources/2134494394715672651.json",
+      "sources/codyembed2.txt"
+    ]
+  },
+  "T3": {
+    "date": "2026-12-20 04:20:59.430",
+    "title": "X · @CodyBennett",
+    "note": "Reply to @chrismasiero, 254.268 seconds after the parent post. Two intervals of about four minutes do not establish a recurring pattern.",
+    "url": "https://x.com/CodyBennett/status/2134504310407123271",
+    "files": [
+      "sources/2134504310407123271.json",
+      "sources/codyembed3.txt"
+    ]
+  },
+  "T4": {
+    "date": "2026-12-20",
+    "title": "How timestamps were calculated",
+    "note": "For a Snowflake ID, (integer ID >> 22) + 1288834974657 gives milliseconds since January 1, 1970 UTC. Whole seconds matched created_timestamp for all 16 posts. This measures time between posts, not reading or typing time.",
+    "url": "https://docs.x.com/fundamentals/x-ids",
+    "files": [
+      "sources/xpostid.txt",
+      "sources/br11kembed.txt",
+      "sources/chrisembed.txt"
+    ]
+  },
+  "T5": {
+    "date": "2026-12-20",
+    "title": "Publishing a thread on X",
+    "note": "The first three @OrionReedOne posts appeared within 1.494 seconds. X’s built-in “Post all” command can publish a prepared thread at once. The interval alone cannot distinguish manual submission from automation.",
+    "url": "https://help.x.com/en/using-x/create-a-thread",
+    "files": [
+      "sources/xhelptext.txt"
+    ]
+  },
+  "E1": {
+    "date": "2025-12-17 22:20:44",
+    "title": "Wayback · Amitābha and the HRC paper",
+    "note": "The archived README calls Amitābha a reference implementation of Holographic Radiance Cascades and links to arXiv:2505.02041. GitHub lists entropylost (user ID 31631663) as owner of repository 884827248. The archived and live pages show the same main revision, 38b7ee2. Repository ownership is distinct from authorship of the paper.",
+    "url": "https://web.archive.org/web/20251217222044/https://github.com/entropylost/amitabha",
+    "files": [
+      "sources/entway.txt",
+      "sources/entgh.txt",
+      "sources/entoldreadme.txt",
+      "sources/entoldcargo.txt",
+      "sources/entoldrust.txt"
+    ]
+  },
+  "E2": {
+    "date": "2026-03-25 → 2026-09-17",
+    "title": "The wiki listed Amitābha before the pull request",
+    "note": "The first wiki revision, d43cd1d, attributed to OrionReed, lists entropylost/amitabha as “Rust/CUDA” under Implementations alongside two other links. The September Wayback capture independently confirms that the link and all three HRC author names were public by then. “Rust/CUDA” is the wiki’s label.",
+    "url": "https://web.archive.org/web/20260917212825/https://radiance.wiki/papers/holographic-rc",
+    "files": [
+      "sources/wikihrc0.txt",
+      "sources/wikicommit.txt",
+      "sources/ww5snap.txt"
+    ]
+  },
+  "E3": {
+    "date": "2026-12-20",
+    "title": "GitHub contributors · 31 + 1",
+    "note": "The contributors endpoint returns OrionReed (ID 16704290, 31 commits) and entropylost (ID 31631663, 1 commit). The latter matches the owner ID in E1. The count covers the repository, including the merge, not just the Reciprocal HRC algorithm.",
+    "url": "https://api.github.com/repos/OrionReed/radiance/contributors",
+    "files": [
+      "sources/entcon.txt",
+      "sources/commits.txt"
+    ]
+  },
+  "E4": {
+    "date": "2026-11-04 22:46:13 → 22:49:48 UTC",
+    "title": "PR #1 · “add vibecoded ray visualizer”",
+    "note": "The entropylost account opened a pull request from its fork entropylost/orion-moment-hrc. GitHub records OrionReed merging it into main as e1083cf 3 minutes 35 seconds later. The recorded interval starts when the PR opened, not when coding began. “Vibecoded” is the PR title, not evidence about the December X replies.",
+    "url": "https://github.com/OrionReed/radiance/pull/1",
+    "files": [
+      "sources/entpr.txt",
+      "sources/entpulls.txt",
+      "sources/entorepo.txt",
+      "sources/entmerge.txt"
+    ]
+  },
+  "E5": {
+    "date": "2026-11-04 22:44:26 UTC",
+    "title": "11cea5e · one new file, 844 lines",
+    "note": "The entire change adds one 844-line file, site/moment-hrc-rays/index.html. It visualizes which rays a point reads in Moment HRC and how those rays are built. The diff contains no Rust/CUDA source from Amitābha and does not change the Reciprocal HRC renderer.",
+    "url": "https://github.com/OrionReed/radiance/commit/11cea5e3c9445700bdb4136cc13dddaa9c0dd625",
+    "files": [
+      "sources/entdiff.txt",
+      "sources/entoldhtml.txt"
+    ]
+  },
+  "E6": {
+    "date": "2026-11-06 04:33:37 UTC",
+    "title": "Where the file went · Digital extensions",
+    "note": "The next commit after the merge, dbbfe32, renames site/moment-hrc-rays/index.html to site/digital-extensions/index.html. Git reports 85% similarity for this rename. The new page imports two helpers from digital-hrc.js. The 85% compares two versions of the visualizer, not the visualizer and R-HRC.",
+    "url": "https://github.com/OrionReed/radiance/commit/dbbfe32aff46aadff57634d225fcc20fee852803",
+    "files": [
+      "sources/entchange.txt",
+      "sources/entdigrenamed.txt",
+      "sources/entpathhist.txt",
+      "sources/entdigitalhist.txt"
+    ]
+  },
+  "E7": {
+    "date": "2026-12-14 → 2026-12-20",
+    "title": "Digital extensions · deployed demo",
+    "note": "The renamed source file is byte-for-byte identical in dbbfe32 and ca8ecd6. The live experiments index lists Digital extensions under Visualisations and Reciprocal HRC as a separate demo.",
+    "url": "https://orionreed.github.io/radiance/digital-extensions/",
+    "files": [
+      "sources/entdigital.txt",
+      "sources/entdeployed.txt",
+      "sources/entdigitalpage.txt"
+    ]
+  },
+  "E8": {
+    "date": "2026-11-19 → 2026-12-13",
+    "title": "Reciprocal HRC · separate directory history",
+    "note": "GitHub attributes all eight commits shown for site/reciprocal-hrc to OrionReed, beginning with 49f1060 on November 19. PR #1 is not one of them. This history documents changes to tracked files. It cannot resolve intellectual priority, discussions outside GitHub or who typed each line.",
+    "url": "https://github.com/OrionReed/radiance/commits/main/site/reciprocal-hrc",
+    "files": [
+      "sources/entchangelog.txt",
+      "sources/entnov.txt"
+    ]
+  },
+  "E9": {
+    "date": "2026-12-07 09:51:26",
+    "title": "A different ray visualizer on the wiki",
+    "note": "The “Ray visualiser” link beside Amitābha in the wiki leads to a Desmos tool credited to fad. The link was already in the March revision. It is not the HTML file added in PR #1.",
+    "url": "https://web.archive.org/web/20261207095126/https://radiance.wiki/tools/hrc-ray-visualiser",
+    "files": [
+      "sources/entwiki0vis.txt",
+      "sources/entvista.txt"
+    ]
+  },
+  "E10": {
+    "date": "2024-09-21 08:58:41 UTC",
+    "title": "Before the first commit · archived GitHub profile",
+    "note": "The archived page identifies the account as entropylost, display name Entropy Lost. Its metadata gives octolytics-dimension-user_id 31631663. The same ID appears on the November 15 profile and on the 2026 pull request. The handle was already in use before the first Amitābha commit.",
+    "url": "https://web.archive.org/web/20240921085841/https://github.com/entropylost",
+    "files": [
+      "sources/rgearly.txt",
+      "sources/rgent24.txt"
+    ]
+  },
+  "E11": {
+    "date": "2024-11-06 14:33:52 UTC",
+    "title": "Amitābha · initial commit 9cd5995",
+    "note": "GitHub’s embedded commit data shows zero parents, displayName “ReversedGravity” and login null for both author and committer. The repository metadata says createdAt 2024-11-07 13:12:25 UTC. A local Git commit can predate creation of the remote repository.",
+    "url": "https://github.com/entropylost/amitabha/commit/9cd59953365cf3f17ea09dbefac3da15f6083048",
+    "files": [
+      "sources/rgcommit.txt"
+    ]
+  },
+  "E12": {
+    "date": "2024-11-06",
+    "title": "Both names occur in the same revision",
+    "note": "Cargo.lock in 9cd5995 already contains eight references to github.com/entropylost/luisa-compute-rs at revision eb26b15. This is a dependency URL, not a declaration that the Git author and account holder are the same person.",
+    "url": "https://github.com/entropylost/amitabha/blob/9cd59953365cf3f17ea09dbefac3da15f6083048/Cargo.lock#L820",
+    "files": [
+      "sources/rglock.txt"
+    ]
+  },
+  "E13": {
+    "date": "2024-11-06 → 2025-11-24",
+    "title": "All 109 commits at revision 38b7ee2",
+    "note": "Across four pages of main history (35 + 35 + 35 + 4 distinct commits), GitHub shows ReversedGravity with no linked login for every author and committer. In contrast, the 2026 visualizer commit 11cea5e links to the entropylost account. The two records do not establish a GitHub rename.",
+    "url": "https://github.com/entropylost/amitabha/commits/38b7ee2364807a4523af6de93cbb2871968c3b85/",
+    "files": [
+      "sources/entpages.txt",
+      "sources/rgsecond.txt",
+      "sources/rgthird.txt",
+      "sources/rgfourth.txt",
+      "sources/rgelpr.txt"
+    ]
+  },
+  "E14": {
+    "date": "2026-12-20",
+    "title": "GitHub Docs · Git names and logins",
+    "note": "“The Git username is not the same as your GitHub username.” A Git author name can be set locally. It is not a verified account identifier.",
+    "url": "https://docs.github.com/en/get-started/git-basics/setting-your-username-in-git",
+    "files": [
+      "sources/rgdocsname.txt"
+    ]
+  },
+  "E15": {
+    "date": "2024-11-15 06:44:57 UTC",
+    "title": "After the first commit · archived GitHub profile",
+    "note": "The profile again shows entropylost, user ID 31631663. The page lists a separate project, amida, for 2D lighting using Radiance Cascades. The two snapshots establish the handle on those dates, not uninterrupted account control.",
+    "url": "https://web.archive.org/web/20241115064457/https://github.com/entropylost",
+    "files": [
+      "sources/rgent24.txt"
+    ]
+  }
+}

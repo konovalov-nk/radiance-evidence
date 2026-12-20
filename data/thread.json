@@ -1,0 +1,263 @@
+[
+  {
+    "id": "2134462440645808482",
+    "author": "OrionReedOne",
+    "utc": "2026-12-20 01:34:36.901",
+    "url": "https://x.com/OrionReedOne/status/2134462440645808482",
+    "text": "I discovered a new algorithm for real-time 2D global illumination.  \n\nA close descendant of Holographic Radiance Cascades, so it runs in constant time regardless of the number of lights, occluders or volumetrics.  \n\nState of the art AFAIK. And simpler, at 25 lines of code\n\n(1/N)",
+    "reply": null,
+    "quote": null,
+    "media": "clip.mp4",
+    "source": [
+      "sources/2134462440645808482.json",
+      "sources/embed2134462440645808482.txt"
+    ],
+    "reply_to_handle": null,
+    "author_id": "2858238545",
+    "created_timestamp": 1797730476
+  },
+  {
+    "id": "2134462444299014165",
+    "author": "OrionReedOne",
+    "utc": "2026-12-20 01:34:37.772",
+    "url": "https://x.com/OrionReedOne/status/2134462444299014165",
+    "text": "One thing I discovered about \"Reciprocal HRC\", is that you can use reverse-mode AD to do the entire downward pass. \n\nHere's the whole CPU implementation for binary opacity.  \n\nYou can play with it here, though this is a test environment and not much fun  https://orionreed.github.io/radiance/reciprocal-hrc/",
+    "reply": "2134462440645808482",
+    "quote": null,
+    "media": "code.jpg",
+    "source": [
+      "sources/2134462444299014165.json",
+      "sources/embed2134462444299014165.txt"
+    ],
+    "reply_to_handle": "OrionReedOne",
+    "author_id": "2858238545",
+    "created_timestamp": 1797730477
+  },
+  {
+    "id": "2134462446911807750",
+    "author": "OrionReedOne",
+    "utc": "2026-12-20 01:34:38.395",
+    "url": "https://x.com/OrionReedOne/status/2134462446911807750",
+    "text": "It has many qualities that are interesting and useful, like being positive semi-definite, reciprocal, the up/down passes are exact transposes of each other (which is why it became so simple) and the energy formulation opens some doors... But it's 1am and I need to pack, so.....",
+    "reply": "2134462444299014165",
+    "quote": null,
+    "media": null,
+    "source": [
+      "sources/2134462446911807750.json",
+      "sources/embed2134462446911807750.txt"
+    ],
+    "reply_to_handle": "OrionReedOne",
+    "author_id": "2858238545",
+    "created_timestamp": 1797730478
+  },
+  {
+    "id": "2134486833870553179",
+    "author": "OrionReedOne",
+    "utc": "2026-12-20 03:11:32.699",
+    "url": "https://x.com/OrionReedOne/status/2134486833870553179",
+    "text": "I should add, HRC is an amazing algorithm already, this just improves on it. In many of these clips you wouldn’t see a big difference. R-HRC removes classes of artefacts, improves accuracy, and is simpler.",
+    "reply": null,
+    "quote": "2134462440645808482",
+    "media": null,
+    "source": [
+      "sources/2134486833870553179.json",
+      "sources/embed2134486833870553179.txt"
+    ],
+    "reply_to_handle": null,
+    "author_id": "2858238545",
+    "created_timestamp": 1797736292
+  },
+  {
+    "id": "2134488993857519872",
+    "author": "Tiamatsurvivor",
+    "utc": "2026-12-20 03:20:07.680",
+    "url": "https://x.com/Tiamatsurvivor/status/2134488993857519872",
+    "text": "@OrionReedOne Gorgeous",
+    "reply": "2134486833870553179",
+    "quote": null,
+    "media": null,
+    "source": [
+      "sources/extra2134488993857519872.json"
+    ],
+    "reply_to_handle": "OrionReedOne",
+    "author_id": "1468365203037650944",
+    "created_timestamp": 1797736807
+  },
+  {
+    "id": "2134492454183207004",
+    "author": "OrionReedOne",
+    "utc": "2026-12-20 03:33:52.686",
+    "url": "https://x.com/OrionReedOne/status/2134492454183207004",
+    "text": "https://x.com/orionreedone/status/2134486833870553179",
+    "reply": "2134462446911807750",
+    "quote": "2134486833870553179",
+    "media": null,
+    "source": [
+      "sources/2134492454183207004.json",
+      "sources/embed2134492454183207004.txt"
+    ],
+    "reply_to_handle": "OrionReedOne",
+    "author_id": "2858238545",
+    "created_timestamp": 1797737632
+  },
+  {
+    "id": "2134492708278350244",
+    "author": "TchiRodu65122",
+    "utc": "2026-12-20 03:34:53.267",
+    "url": "https://x.com/TchiRodu65122/status/2134492708278350244",
+    "text": "@OrionReedOne What's the performance like in the rig you have?",
+    "reply": "2134486833870553179",
+    "quote": null,
+    "media": null,
+    "source": [
+      "sources/extra2134492708278350244.json"
+    ],
+    "reply_to_handle": "OrionReedOne",
+    "author_id": "2018389363369922560",
+    "created_timestamp": 1797737693
+  },
+  {
+    "id": "2134493298307801144",
+    "author": "br11k_dev",
+    "utc": "2026-12-20 03:37:13.941",
+    "url": "https://x.com/br11k_dev/status/2134493298307801144",
+    "text": "Please, please mention the original authors because I couldn't find any attribution and it makes me feel like this is just an attempt to build an audience on someone else's previous amazing work ☺️\n\nI am sorry for feeling that way but I can't help but notice these cases across Twitter from time to time. And this time I actually remember the orignal work was a paper for PoE2 video game, and I remember interacting with the original demo.\n\nWe don't want that, do we?\nSo I'm just gonna leave it here.\n\nOriginal: Radiance Cascades\nAuthor: Alexander Sannikov (Grinding Gear Games / Path of Exile 2)\nPresented at ExileCon 2023 and used in Path of Exile 2 for screen-space global illumination\nWIP preprint: https://github.com/Raikiri/RadianceCascadesPaper\nWiki: https://radiance.wiki/\nSite: https://radiance-cascades.com/\n\nHolographic Radiance Cascades (HRC)\nAuthors: Rouli Freeman, Alexander Sannikov, Adrian Margel\nPaper (2025): https://arxiv.org/abs/2505.02041\nThis is the work Orion Reed’s Reciprocal HRC builds on. Attribution to the original authors is worth including.",
+    "reply": "2134462440645808482",
+    "quote": null,
+    "media": "br0.jpg",
+    "source": [
+      "sources/2134493298307801144.json"
+    ],
+    "reply_to_handle": "OrionReedOne",
+    "author_id": "2035575047868583936",
+    "created_timestamp": 1797737833
+  },
+  {
+    "id": "2134494067249631692",
+    "author": "CodyBennett",
+    "utc": "2026-12-20 03:40:17.271",
+    "url": "https://x.com/CodyBennett/status/2134494067249631692",
+    "text": "@yunqalus @OrionReedOne Yes, we all have a cabal where we talk about this. The mentioned paper does not prescribe a topology, such as \"holographic radiance cascades,\" which uses the penumbra criterion from Alexander's unpublished manuscript. This is meaningfully different.\nhttps://arxiv.org/abs/2505.02041",
+    "reply": "2134492389205021019",
+    "quote": null,
+    "media": null,
+    "source": [
+      "sources/2134494067249631692.json"
+    ],
+    "reply_to_handle": "yunqalus",
+    "author_id": "1385230127357841411",
+    "created_timestamp": 1797738017
+  },
+  {
+    "id": "2134494394715672651",
+    "author": "CodyBennett",
+    "utc": "2026-12-20 03:41:35.345",
+    "url": "https://x.com/CodyBennett/status/2134494394715672651",
+    "text": "@br11k_dev @OrionReedOne I very much appreciate this, but it is misinformed. You'll also find more publications that combine ideas here in the coming year for more novel applications.\nhttps://x.com/CodyBennett/status/2134494067249631692",
+    "reply": "2134493298307801144",
+    "quote": "2134494067249631692",
+    "media": null,
+    "source": [
+      "sources/2134494394715672651.json"
+    ],
+    "reply_to_handle": "br11k_dev",
+    "author_id": "1385230127357841411",
+    "created_timestamp": 1797738095
+  },
+  {
+    "id": "2134498121883193514",
+    "author": "benhouston3d",
+    "utc": "2026-12-20 03:56:23.971",
+    "url": "https://x.com/benhouston3d/status/2134498121883193514",
+    "text": "@OrionReedOne I think it runs in O(N^2 log N) per bounce.",
+    "reply": "2134462444299014165",
+    "quote": null,
+    "media": null,
+    "source": [
+      "sources/extra2134498121883193514.json"
+    ],
+    "reply_to_handle": "OrionReedOne",
+    "author_id": "401977597",
+    "created_timestamp": 1797738983
+  },
+  {
+    "id": "2134503243929764269",
+    "author": "chrismasiero",
+    "utc": "2026-12-20 04:16:45.162",
+    "url": "https://x.com/chrismasiero/status/2134503243929764269",
+    "text": "@CodyBennett @br11k_dev @OrionReedOne Doesn't seem misinformed.  Different applications are not really a discovery.",
+    "reply": "2134494394715672651",
+    "quote": null,
+    "media": null,
+    "source": [
+      "sources/2134503243929764269.json"
+    ],
+    "reply_to_handle": "CodyBennett",
+    "author_id": "47836183",
+    "created_timestamp": 1797740205
+  },
+  {
+    "id": "2134504310407123271",
+    "author": "CodyBennett",
+    "utc": "2026-12-20 04:20:59.430",
+    "url": "https://x.com/CodyBennett/status/2134504310407123271",
+    "text": "@chrismasiero @br11k_dev @OrionReedOne Okay. I would implore you to spend more time reading what I said, starting with the quoted tweet.",
+    "reply": "2134503243929764269",
+    "quote": null,
+    "media": null,
+    "source": [
+      "sources/2134504310407123271.json"
+    ],
+    "reply_to_handle": "chrismasiero",
+    "author_id": "1385230127357841411",
+    "created_timestamp": 1797740459
+  },
+  {
+    "id": "2134512826505187362",
+    "author": "UnfleshedO",
+    "utc": "2026-12-20 04:54:49.826",
+    "url": "https://x.com/UnfleshedO/status/2134512826505187362",
+    "text": "@br11k_dev @OrionReedOne He explicitly said \"A close descendant of Holographic Radiance Cascades\". Those land aknowledgement posts are better left to the furries.",
+    "reply": "2134493298307801144",
+    "quote": null,
+    "media": null,
+    "source": [
+      "sources/2134512826505187362.json"
+    ],
+    "reply_to_handle": "br11k_dev",
+    "author_id": "1108440941600428032",
+    "created_timestamp": 1797742489
+  },
+  {
+    "id": "2134516103217066033",
+    "author": "anselm_io",
+    "utc": "2026-12-20 05:07:51.055",
+    "url": "https://x.com/anselm_io/status/2134516103217066033",
+    "text": "@OrionReedOne does it generalize to 3d?",
+    "reply": "2134486833870553179",
+    "quote": null,
+    "media": null,
+    "source": [
+      "sources/extra2134516103217066033.json"
+    ],
+    "reply_to_handle": "OrionReedOne",
+    "author_id": "191996444",
+    "created_timestamp": 1797743271
+  },
+  {
+    "id": "2134520216466166231",
+    "author": "2li4iERS0zSxa",
+    "utc": "2026-12-20 05:24:11.730",
+    "url": "https://x.com/2li4iERS0zSxa/status/2134520216466166231",
+    "text": "@br11k_dev @OrionReedOne because he didn't \"come up\" with a new algorithm. probably told claude to make no mistakes and it fed him a pre-existing idea as novel innovation.",
+    "reply": "2134493298307801144",
+    "quote": null,
+    "media": null,
+    "source": [
+      "sources/2134520216466166231.json"
+    ],
+    "reply_to_handle": "br11k_dev",
+    "author_id": "2037033680083050496",
+    "created_timestamp": 1797744251
+  }
+]

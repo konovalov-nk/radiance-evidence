@@ -1,0 +1,1142 @@
+{
+  "ytoldexact": {
+    "file": "sources/ytoldexact.txt",
+    "sha256": "63f02e01a3d71d2b626f575736eb23faf4d89189c08e3520123a626efa2f6087",
+    "saved_utc": "2026-12-20 06:32:14",
+    "bytes": 646198
+  },
+  "ytnewarchsnap": {
+    "file": "sources/ytnewarchsnap.txt",
+    "sha256": "8a01ef01d86edcbc89aef41813225e78984c3d8a84b36ac54b277671b8b6b922",
+    "saved_utc": "2026-12-20 06:32:43",
+    "bytes": 874838
+  },
+  "ytoldabout": {
+    "file": "sources/ytoldabout.txt",
+    "sha256": "ee0dd3ec755530dd8efeae70e495b99320f162f776ca58982a7e5b6058ebf059",
+    "saved_utc": "2026-12-20 06:32:11",
+    "bytes": 1091526
+  },
+  "ytoldfeed": {
+    "file": "sources/ytoldfeed.txt",
+    "sha256": "d3d1c236e8fd71248bf2f1d9db327aca079856a0314d61cedc0984e7da6c2c34",
+    "saved_utc": "2026-12-20 06:33:32",
+    "bytes": 694
+  },
+  "ytbynewid": {
+    "file": "sources/ytbynewid.txt",
+    "sha256": "7c46e06968774db1f5678d5f18884c433af426c7d7793a2ac44f9172070b059e",
+    "saved_utc": "2026-12-20 06:32:40",
+    "bytes": 920003
+  },
+  "ytnewfeed": {
+    "file": "sources/ytnewfeed.txt",
+    "sha256": "fbce2274c784129e6a860b13ff21d60521d61bbc0c7191f6811dcc22eef56d4f",
+    "saved_utc": "2026-12-20 06:33:32",
+    "bytes": 672
+  },
+  "ytnewvideos": {
+    "file": "sources/ytnewvideos.txt",
+    "sha256": "78e7436db5a4b9e9f0c5573aaa3e0af08c0b302abd56f453148b0710694b76f9",
+    "saved_utc": "2026-12-20 06:32:11",
+    "bytes": 915188
+  },
+  "ytchange": {
+    "file": "sources/ytchange.txt",
+    "sha256": "51171ae1ecd1a9e4c87578c4b102faa9cd4f6fdcf819d66d4719f12b37a97838",
+    "saved_utc": "2026-12-20 06:28:17",
+    "bytes": 929333
+  },
+  "dsgpolicyoldsnap": {
+    "file": "sources/dsgpolicyoldsnap.txt",
+    "sha256": "cb1f08dd34e51298ebee4840ac48baa20f94675037cb4c9489a9515d115f2529",
+    "saved_utc": "2026-12-20 06:33:59",
+    "bytes": 57766
+  },
+  "blockoldsnap": {
+    "file": "sources/blockoldsnap.txt",
+    "sha256": "6538c65f0b570aed172c266732511e03483cc1cbddb9dfad52403ef5e393d56e",
+    "saved_utc": "2026-12-20 06:32:43",
+    "bytes": 268188
+  },
+  "blockarchghsnap": {
+    "file": "sources/blockarchghsnap.txt",
+    "sha256": "ee7c0ace6a429c4e37155c5ef2b414ebbe2509ab94802cb5d320cdb612c9d1a7",
+    "saved_utc": "2026-12-20 06:34:00",
+    "bytes": 296069
+  },
+  "ghoriginal": {
+    "file": "sources/ghoriginal.txt",
+    "sha256": "85cec23a14d86c8fb42fb47718589816cef27f2642da9268e56b834ac4354c7a",
+    "saved_utc": "2026-12-20 06:33:11",
+    "bytes": 1232
+  },
+  "ghnew": {
+    "file": "sources/ghnew.txt",
+    "sha256": "622afd675e7929e81c2fc4408ad0423dd7990bf29c904f65820fdf60cfa4d8a6",
+    "saved_utc": "2026-12-20 06:33:11",
+    "bytes": 1124
+  },
+  "blockorgrepos": {
+    "file": "sources/blockorgrepos.txt",
+    "sha256": "c3bfed386745df6fabf76349a52c9d2d599ce686d691ded19ccb9501234d27d6",
+    "saved_utc": "2026-12-20 06:32:41",
+    "bytes": 182582
+  },
+  "ghmsmlsnap": {
+    "file": "sources/ghmsmlsnap.txt",
+    "sha256": "3c1e7d76093139c4ed159b9d86aa86edb47f88957ec969dad98909ae28a00eaa",
+    "saved_utc": "2026-12-20 06:33:34",
+    "bytes": 301395
+  },
+  "repoDSG": {
+    "file": "sources/repoDSG.txt",
+    "sha256": "1615c578c5fa7cc8390f61ca4d9069eb60041d2909b27a5d9efd469770a1f7e1",
+    "saved_utc": "2026-12-20 06:32:40",
+    "bytes": 6805
+  },
+  "dsgcvtimesnap": {
+    "file": "sources/dsgcvtimesnap.pdf",
+    "sha256": "2783a7856b4408d7c02d4804adc5821d369bc55ca3896c1aa797e0556ca3c94a",
+    "saved_utc": "2026-12-20 06:32:45",
+    "bytes": 119798
+  },
+  "archiveblog": {
+    "file": "sources/archiveblog.txt",
+    "sha256": "458d6e127fe0828a1e8a97d04bc7c7f7ddf6f8cbd3916209e3e009df8c976d65",
+    "saved_utc": "2026-12-20 06:27:02",
+    "bytes": 54658
+  },
+  "video--q-kk-NMFbA": {
+    "file": "sources/video--q-kk-NMFbA.txt",
+    "sha256": "d7eff824e9749c26ccd8b15c54a551a3b49e3726b06398cfc69cc9f78ffe09d6",
+    "saved_utc": "2026-12-20 06:34:34",
+    "bytes": 885
+  },
+  "watch-GK5oRDTa72o": {
+    "file": "sources/watch-GK5oRDTa72o.txt",
+    "sha256": "bb0bf46011b6343f16c6d2786f2bf850d5579ea69bd149c530826780d75398a4",
+    "saved_utc": "2026-12-20 06:34:35",
+    "bytes": 1293602
+  },
+  "video-GK5oRDTa72o": {
+    "file": "sources/video-GK5oRDTa72o.txt",
+    "sha256": "4b28208aebc269f76d5c6efa186a76d85293622eeceb992b502325e896fd0499",
+    "saved_utc": "2026-12-20 06:34:34",
+    "bytes": 944
+  },
+  "watch-BmLm6aERWaI": {
+    "file": "sources/watch-BmLm6aERWaI.txt",
+    "sha256": "80bb0ceb013d1eb0e5edb28fa56085eec01fe1298f38be6a3edf1af41a127f15",
+    "saved_utc": "2026-12-20 06:34:35",
+    "bytes": 1483324
+  },
+  "video-BmLm6aERWaI": {
+    "file": "sources/video-BmLm6aERWaI.txt",
+    "sha256": "ad1f33789db252db0835fa75acfa4588e882f1f3e62105c363da644c5b878e46",
+    "saved_utc": "2026-12-20 06:34:34",
+    "bytes": 974
+  },
+  "archiveGH": {
+    "file": "sources/archiveGH.txt",
+    "sha256": "bfb6b0c86265a0a0dde3e85f17c0feb0061fb1103a8caaad95e458a2054d57d3",
+    "saved_utc": "2026-12-20 06:25:48",
+    "bytes": 195630
+  },
+  "githubId": {
+    "file": "sources/githubId.txt",
+    "sha256": "9d597859f40afc0ecc7c732ef09ca4a8b1f40046e10a694d42c281b45d1a87a3",
+    "saved_utc": "2026-12-20 06:31:02",
+    "bytes": 1421
+  },
+  "archiveX": {
+    "file": "sources/archiveX.txt",
+    "sha256": "2e12753d0fa9ee385196f4bb9eb553f4ab80a94ded3c541e65cd87c9a23ae67f",
+    "saved_utc": "2026-12-20 06:25:48",
+    "bytes": 214224
+  },
+  "1784871153787420920.json": {
+    "file": "sources/1784871153787420920.json",
+    "sha256": "ee76c85b54fd77714c8a9d1fdaef88d77fb55540a8369b4e9685eacd09102145",
+    "saved_utc": "2026-12-20 06:27:40",
+    "bytes": 6760
+  },
+  "oldtweetembed": {
+    "file": "sources/oldtweetembed.txt",
+    "sha256": "dc570fe7eb507f6479d40b58c4b123645112453a2c227e0d89d40ae95ca3fb73",
+    "saved_utc": "2026-12-20 06:28:17",
+    "bytes": 1252
+  },
+  "oldnews": {
+    "file": "sources/oldnews.txt",
+    "sha256": "3aa8f46fd6894f72f4952a9dfb54177d6272bba508cf5893087b236bd139ac43",
+    "saved_utc": "2026-12-20 06:27:40",
+    "bytes": 20711
+  },
+  "oldsite": {
+    "file": "sources/oldsite.txt",
+    "sha256": "39a31a0328b785bce96a7e40104ccdb7438f1d9d24a38a5c9b10025914eb9faf",
+    "saved_utc": "2026-12-20 06:31:02",
+    "bytes": 8495
+  },
+  "1901383095648927881.json": {
+    "file": "sources/1901383095648927881.json",
+    "sha256": "2ab154148b8bf5d56d983fcae7dda0aa7c35c4deae1e0ed271089c040008d472",
+    "saved_utc": "2026-12-20 06:27:40",
+    "bytes": 5795
+  },
+  "skyhistory": {
+    "file": "sources/skyhistory.txt",
+    "sha256": "32c2a1d00048cc90ab6c890827457ae90418a3b0df02fda2d0050318f994e624",
+    "saved_utc": "2026-12-20 06:27:02",
+    "bytes": 2288
+  },
+  "dns": {
+    "file": "sources/dns.txt",
+    "sha256": "e713833b15f67630d998b0cd64efe41da4ceceba6e4a0615e1a06ac091bde07d",
+    "saved_utc": "2026-12-20 06:27:40",
+    "bytes": 277
+  },
+  "skydid": {
+    "file": "sources/skydid.txt",
+    "sha256": "ca2847127b9e3165a0bc72673e5c4ae51b9cf0eebbfae2f4e4cc98b5a337d231",
+    "saved_utc": "2026-12-20 06:31:02",
+    "bytes": 42
+  },
+  "skyprof": {
+    "file": "sources/skyprof.txt",
+    "sha256": "92c06b0a189a99f57641fd7540627bf0c81ba17b8ad607fb7302ab7033cd3a17",
+    "saved_utc": "2026-12-20 06:26:19",
+    "bytes": 811
+  },
+  "skyoldrecord": {
+    "file": "sources/skyoldrecord.txt",
+    "sha256": "ebe9d6708670edc041ac477463ae42c55e1618a3997ae715f29232c0a0bbb13d",
+    "saved_utc": "2026-12-20 06:31:37",
+    "bytes": 1032
+  },
+  "skyThread": {
+    "file": "sources/skyThread.txt",
+    "sha256": "21ff14a1e960fb8e9243f26109428261661e09b2f9d54f558de1f1d5554842f0",
+    "saved_utc": "2026-12-20 06:27:02",
+    "bytes": 18741
+  },
+  "imageSky.jpg": {
+    "file": "sources/imageSky.jpg",
+    "sha256": "02a15d80f43b5430e33272c9e51d5dbf46555fa4db4a43e60a3795942d40629d",
+    "saved_utc": "2026-12-20 06:30:02",
+    "bytes": 90112
+  },
+  "skyquotes": {
+    "file": "sources/skyquotes.txt",
+    "sha256": "8f2136c1d6a4792770e948a3f083e619dc57d9d4d1e2e33ad0cb0d6d35002f76",
+    "saved_utc": "2026-12-20 06:33:11",
+    "bytes": 6810
+  },
+  "archivesp": {
+    "file": "sources/archivesp.txt",
+    "sha256": "cdb49cbf7ebe6979d0bee63639bc7ef84fc19f98b2f005c31f94622f2c5c8b6c",
+    "saved_utc": "2026-12-20 06:27:04",
+    "bytes": 6864
+  },
+  "event": {
+    "file": "sources/event.txt",
+    "sha256": "1288a6bdd7c7c668a1cda5a62a524a2629bb464b91bc2b2f85bb88353fc120e5",
+    "saved_utc": "2026-12-20 06:27:01",
+    "bytes": 160378
+  },
+  "live": {
+    "file": "sources/live.txt",
+    "sha256": "3044480d02a377c2c2030afc6d77d4e2a806a0037ca14e4520774ccc6843c988",
+    "saved_utc": "2026-12-20 06:27:01",
+    "bytes": 41913
+  },
+  "paper": {
+    "file": "sources/paper.txt",
+    "sha256": "467d91685ddb409d5b008d8a499fed5fe210bec084253eb2306b45bc6734bbf1",
+    "saved_utc": "2026-12-20 06:25:46",
+    "bytes": 40165
+  },
+  "paperpdf": {
+    "file": "sources/paperpdf.pdf",
+    "sha256": "3a3c07584d4bcd6adc9ac0a83d776e48e535f08cb2a9b35f98250019cbfe2645",
+    "saved_utc": "2026-12-20 06:27:41",
+    "bytes": 11574121
+  },
+  "wikihrc0": {
+    "file": "sources/wikihrc0.txt",
+    "sha256": "c6958625152b5a21da4ccdc64a34c3b9afa242f906732dc3d63471a35111bcff",
+    "saved_utc": "2026-12-20 06:28:48",
+    "bytes": 910
+  },
+  "wikicommit": {
+    "file": "sources/wikicommit.txt",
+    "sha256": "77e1ec3b12f274c10143bc8208639468116088447af1bfd542275dec57b0db48",
+    "saved_utc": "2026-12-20 06:27:01",
+    "bytes": 16175
+  },
+  "wiki": {
+    "file": "sources/wiki.txt",
+    "sha256": "7992f3f7a9412b5e0db89f1200ce0d621dc7183dc0121257b830fbeb2a22b18d",
+    "saved_utc": "2026-12-20 06:25:46",
+    "bytes": 5424
+  },
+  "ww2": {
+    "file": "sources/ww2.txt",
+    "sha256": "73809e3e067b7eef6e08a4d2dfa66394b0aab7f19957fae29c1d34a87be4892f",
+    "saved_utc": "2026-12-20 06:29:16",
+    "bytes": 41159
+  },
+  "ww6snap": {
+    "file": "sources/ww6snap.txt",
+    "sha256": "bec1a7fb63aa48107ca5ea6d876cf8802104896593cc8ef40c65f8c59ea751b8",
+    "saved_utc": "2026-12-20 06:31:05",
+    "bytes": 32616
+  },
+  "ww5snap": {
+    "file": "sources/ww5snap.txt",
+    "sha256": "8c9baa4f60948275dca7b99987c85de56889d763f5a9257248678b78cb54e263",
+    "saved_utc": "2026-12-20 06:30:04",
+    "bytes": 33080
+  },
+  "folkpr": {
+    "file": "sources/folkpr.txt",
+    "sha256": "2dca4e48e53ddafbf0bb117a46b5acc3d3d138e053bfd22e24226665b7cc5c22",
+    "saved_utc": "2026-12-20 06:27:01",
+    "bytes": 15178
+  },
+  "oldfolkurl": {
+    "file": "sources/oldfolkurl.txt",
+    "sha256": "ed4d067849a1dfb2ddf2244d277e5958c1903a364713c678d2f3046c81bfc634",
+    "saved_utc": "2026-12-20 06:30:03",
+    "bytes": 6018
+  },
+  "fork": {
+    "file": "sources/fork.txt",
+    "sha256": "eecacfcf842bec3f68fca34c016f02fb00208dc85344d0d108a020066f87e52f",
+    "saved_utc": "2026-12-20 06:29:15",
+    "bytes": 15397
+  },
+  "fork2": {
+    "file": "sources/fork2.txt",
+    "sha256": "40d84cafe883b0670bf8fdd45d51494d1fe961d9927179d832419cabf59454fb",
+    "saved_utc": "2026-12-20 06:29:16",
+    "bytes": 14944
+  },
+  "compare": {
+    "file": "sources/compare.txt",
+    "sha256": "8b96394061cb8c1f240f99d05052ac4d7c1b3810ae35e60aac41a27923329a4c",
+    "saved_utc": "2026-12-20 06:30:03",
+    "bytes": 820412
+  },
+  "githubfolk": {
+    "file": "sources/githubfolk.txt",
+    "sha256": "34ea86f77afa7b6ed542099f1fd75e00dead774f0a497b6df176bcef15ad48b4",
+    "saved_utc": "2026-12-20 06:28:18",
+    "bytes": 41964
+  },
+  "folkRCpath": {
+    "file": "sources/folkRCpath.txt",
+    "sha256": "69479febb7f019f57b66444b1b7e9602f4dbdbc8dc3e889b3fa30fd3804da63c",
+    "saved_utc": "2026-12-20 06:31:37",
+    "bytes": 249483
+  },
+  "wwfolkrc": {
+    "file": "sources/wwfolkrc.txt",
+    "sha256": "629ef8345fe1d50a25b06acdb5a6c88a95661330ae854ff35b66deceb4dddcd5",
+    "saved_utc": "2026-12-20 06:31:41",
+    "bytes": 15567
+  },
+  "c2": {
+    "file": "sources/c2.txt",
+    "sha256": "54f3f2a87ab252177a8b06a219d3a308af2a41aa11052d9379fe40ff3268d4af",
+    "saved_utc": "2026-12-20 06:25:46",
+    "bytes": 135551
+  },
+  "repo": {
+    "file": "sources/repo.txt",
+    "sha256": "69a96556aca660c55f6068f2ccb7590109a29f4d56cd65f60f9b3b0195a2252a",
+    "saved_utc": "2026-12-20 06:25:46",
+    "bytes": 5074
+  },
+  "commits": {
+    "file": "sources/commits.txt",
+    "sha256": "d2821c9f357f321be6a09efac1145fd7884d8cd6d533c6290428d2f1419bf265",
+    "saved_utc": "2026-12-20 06:25:46",
+    "bytes": 106296
+  },
+  "rhrccommit": {
+    "file": "sources/rhrccommit.txt",
+    "sha256": "98f1361ba3c2c6b37ee67fb412f045a106fffe32e058e8f52c505566688ea432",
+    "saved_utc": "2026-12-20 06:28:18",
+    "bytes": 638911
+  },
+  "c1": {
+    "file": "sources/c1.txt",
+    "sha256": "c58b58fa6659f224809c6a8a5c4e8d53a94fac58b951cc1df933911147ed8510",
+    "saved_utc": "2026-12-20 06:25:46",
+    "bytes": 83118
+  },
+  "deploynov": {
+    "file": "sources/deploynov.txt",
+    "sha256": "5f93a91fe412d2b62d18a9c1b3b18fa0bfcc263fdc8d2d2833ab0877db65ca71",
+    "saved_utc": "2026-12-20 06:33:11",
+    "bytes": 9923
+  },
+  "rcsitegit": {
+    "file": "sources/rcsitegit.txt",
+    "sha256": "4041ebabd108666bc7edf8419477b35143484d5c2c071c479dc314f110e43ca6",
+    "saved_utc": "2026-12-20 06:31:02",
+    "bytes": 16696
+  },
+  "rhrcsimple": {
+    "file": "sources/rhrcsimple.txt",
+    "sha256": "e3a9c06ae37a7193224c078371c1b29f10236c785debe221c911ca40f4c6a6b4",
+    "saved_utc": "2026-12-20 06:28:18",
+    "bytes": 110022
+  },
+  "rcdeploy": {
+    "file": "sources/rcdeploy.txt",
+    "sha256": "e2b8883dab5a25d09c5c2ad352d1e169eb4217f07699b09d5e3d2ff1f71c6c27",
+    "saved_utc": "2026-12-20 06:31:37",
+    "bytes": 92089
+  },
+  "deploylatest": {
+    "file": "sources/deploylatest.txt",
+    "sha256": "f6df5209eb83477dedd10aef5ad8144bd35461cc04f5664a4c035b1d434ff6b4",
+    "saved_utc": "2026-12-20 06:33:11",
+    "bytes": 6629
+  },
+  "rcsource": {
+    "file": "sources/radiance.zip",
+    "sha256": "0572d6f6ce4ba2e256e4b0f428752a305e5f6d66184f23237036556cfb3fd050",
+    "saved_utc": "2026-12-20 06:27:41",
+    "bytes": 480349
+  },
+  "wwdemo": {
+    "file": "sources/wwdemo.txt",
+    "sha256": "284a0111b10a4fbca35d40a8e007e808da2bf064ff40bf6bb8a46174a8738db6",
+    "saved_utc": "2026-12-20 06:30:07",
+    "bytes": 4892
+  },
+  "koi1snap": {
+    "file": "sources/koi1snap.txt",
+    "sha256": "458bd7721b23ecb2a908d454ebdaad5249a570b422a06735cff63f4d41a29fcb",
+    "saved_utc": "2026-12-20 06:37:38",
+    "bytes": 74476
+  },
+  "koi2snap": {
+    "file": "sources/koi2snap.txt",
+    "sha256": "9b358751b5eb0c2717f069e207cb89e3c442b7ec802b3287e4323411056e3a1b",
+    "saved_utc": "2026-12-20 06:37:40",
+    "bytes": 56010
+  },
+  "koi0snap": {
+    "file": "sources/koi0snap.txt",
+    "sha256": "38babe53571ac24af779c9a03324a0a82784590b7efa7debb63e58eb9835df6d",
+    "saved_utc": "2026-12-20 06:37:42",
+    "bytes": 69677
+  },
+  "zenodo": {
+    "file": "sources/zenodo.txt",
+    "sha256": "c7248e3a90e125cbad80a4dc9dd7809fe09ba3782c7e43a723c8abd73f0c6fc7",
+    "saved_utc": "2026-12-20 06:37:37",
+    "bytes": 4806
+  },
+  "datacite": {
+    "file": "sources/datacite.txt",
+    "sha256": "f9fda3c1dca70c07073ec32dc7e9189d8472210e3e72f8a9aa9eb6317a39a19c",
+    "saved_utc": "2026-12-20 06:37:37",
+    "bytes": 6315
+  },
+  "datacitepair": {
+    "file": "sources/datacitepair.txt",
+    "sha256": "2e025d6b627760dea7dedd531b76c4868a5a73e2a5085e2c69b05e1006d44399",
+    "saved_utc": "2026-12-20 06:37:38",
+    "bytes": 7743
+  },
+  "koi3snap": {
+    "file": "sources/koi3snap.txt",
+    "sha256": "bb4e57666cfd91eccca06ff6cf6cb2e03f13d09dd7e348b8ab1bb31f6bedb898",
+    "saved_utc": "2026-12-20 06:37:39",
+    "bytes": 56259
+  },
+  "site": {
+    "file": "sources/site.txt",
+    "sha256": "e2c849f3dab590b58a763a97d7d759cf3c46421824890499d46273760cbf4a04",
+    "saved_utc": "2026-12-20 06:25:46",
+    "bytes": 9583
+  },
+  "s2026": {
+    "file": "sources/s2026.txt",
+    "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+    "saved_utc": "2026-12-20 06:37:18",
+    "bytes": 55
+  },
+  "scommits": {
+    "file": "sources/scommits.txt",
+    "sha256": "548a60715da49787ccb601bd8d24ca516464d7ae6b2d2bc3a6986695302aad9c",
+    "saved_utc": "2026-12-20 06:37:18",
+    "bytes": 160919
+  },
+  "gist": {
+    "file": "sources/gist.txt",
+    "sha256": "e41a5117afeb0006c0b2923bdebf4ae65b857a376996f528257059876093b463",
+    "saved_utc": "2026-12-20 06:31:02",
+    "bytes": 70526
+  },
+  "orionskyleave": {
+    "file": "sources/orionskyleave.txt",
+    "sha256": "7a7ec65cace6dcb0782873512be63eba194c241884dd9060117dfb94605686f6",
+    "saved_utc": "2026-12-20 06:48:34",
+    "bytes": 1371
+  },
+  "orionskyink": {
+    "file": "sources/orionskyink.txt",
+    "sha256": "32ae4696932f03812869bd3f7bac923b1a49479098861ebd0319d2833bf071c8",
+    "saved_utc": "2026-12-20 06:48:04",
+    "bytes": 1752
+  },
+  "oriGHat": {
+    "file": "sources/oriGHat.txt",
+    "sha256": "494ea124647417cc451faadd095c8696712ea9cf7500fe9ca08d101becf24537",
+    "saved_utc": "2026-12-20 06:48:05",
+    "bytes": 4339
+  },
+  "oriontalk": {
+    "file": "sources/oriontalk.txt",
+    "sha256": "fe3d6296cd134f3b3df4482e6cc07d74d21b58cd4b9b407b03eec5cc6aaaf83f",
+    "saved_utc": "2026-12-20 06:47:29",
+    "bytes": 1412624
+  },
+  "orionink": {
+    "file": "sources/orionink.txt",
+    "sha256": "ebf35d82100978e0529886770534eed4b15c0c192bbbad5eab1044d17cc6ee80",
+    "saved_utc": "2026-12-20 06:47:29",
+    "bytes": 8681
+  },
+  "oriongoto": {
+    "file": "sources/oriongoto.txt",
+    "sha256": "8807266f8b68c4b3468f1381e52191a393cb72e84e30f7ff4370deae0abda93a",
+    "saved_utc": "2026-12-20 06:47:29",
+    "bytes": 40967
+  },
+  "orionjotb": {
+    "file": "sources/orionjotb.txt",
+    "sha256": "3c4b49138522e88b3173302e2689afd23516d05cab3426dfddab5877ea67f55e",
+    "saved_utc": "2026-12-20 06:47:29",
+    "bytes": 1391631
+  },
+  "codyarchivesnap": {
+    "file": "sources/codyarchivesnap.txt",
+    "sha256": "70af296638163934d8a3ee8ab74659b16cba85b3252a7f59b2a4ae5aa434420b",
+    "saved_utc": "2026-12-20 06:47:31",
+    "bytes": 419135
+  },
+  "codyGH": {
+    "file": "sources/codyGH.txt",
+    "sha256": "93743a250f44ec5731e2638360cbe8de9f579e0db461e58d4d9fbf5ccbaa98c8",
+    "saved_utc": "2026-12-20 06:46:55",
+    "bytes": 1376
+  },
+  "codcastvideo": {
+    "file": "sources/codcastvideo.txt",
+    "sha256": "e4628e0b37dad8518777c3d1855872d4e555adf4ef9860eea40400c8e8448d3b",
+    "saved_utc": "2026-12-20 06:48:04",
+    "bytes": 1559202
+  },
+  "codcast": {
+    "file": "sources/codcast.txt",
+    "sha256": "a03bd6c6884fb8d917a9ea2ffeefd15738d0857e14ff94e4ec4cb8abc4a75b91",
+    "saved_utc": "2026-12-20 06:47:29",
+    "bytes": 305730
+  },
+  "codcastoldsnap": {
+    "file": "sources/codcastoldsnap.txt",
+    "sha256": "23df399369cb2bce3c5d7034052db4cb4758fddada61feb3bf23d75841d30cb6",
+    "saved_utc": "2026-12-20 06:48:35",
+    "bytes": 71804
+  },
+  "codycomments29779": {
+    "file": "sources/codycomments29779.txt",
+    "sha256": "550fc730a0713e39a1929017a9f51d552daa68264dd8fa99027259f330073f7f",
+    "saved_utc": "2026-12-20 06:47:28",
+    "bytes": 14099
+  },
+  "codyoldembed": {
+    "file": "sources/codyoldembed.txt",
+    "sha256": "d4d81c6109ee8c93037b9938a9087968a1d583f4106261f0198356d5c5eda3cf",
+    "saved_utc": "2026-12-20 06:46:55",
+    "bytes": 838
+  },
+  "codyold": {
+    "file": "sources/codyold.txt",
+    "sha256": "f519a3a2f25bbdac1482bc4856a04d400ca771ae92c0e9e617e09725e8474b25",
+    "saved_utc": "2026-12-20 06:46:57",
+    "bytes": 3705
+  },
+  "codyrcsnap": {
+    "file": "sources/codyrcsnap.txt",
+    "sha256": "9bd39e8bed2ffcef6a2efaf0c5ada656df373a0510a385e635724d08e5ee2552",
+    "saved_utc": "2026-12-20 06:48:06",
+    "bytes": 250955
+  },
+  "codyrcgit": {
+    "file": "sources/codyrcgit.txt",
+    "sha256": "819347b5f962c2e54ee495f7d98dd1350e8cb50e78f7e1404955a8967ea3d15f",
+    "saved_utc": "2026-12-20 06:47:28",
+    "bytes": 5623
+  },
+  "codyrcmd": {
+    "file": "sources/codyrcmd.txt",
+    "sha256": "ebd81857430c17f4ba3bf46803dec2b4de3ebfb089a080b569c621305ab2dfcc",
+    "saved_utc": "2026-12-20 06:47:28",
+    "bytes": 2237
+  },
+  "codycomments263": {
+    "file": "sources/codycomments263.txt",
+    "sha256": "a64262cb8761d8ba1078d17ef60062aae83d0732fab54c73f59ae847a2676fac",
+    "saved_utc": "2026-12-20 06:47:28",
+    "bytes": 8392
+  },
+  "codycomments3353": {
+    "file": "sources/codycomments3353.txt",
+    "sha256": "86cc4d76a87431e7375673c4d81d5ae7aafe2c8eacbff89548efcb1e5e579a62",
+    "saved_utc": "2026-12-20 06:47:28",
+    "bytes": 15254
+  },
+  "codycomments31391": {
+    "file": "sources/codycomments31391.txt",
+    "sha256": "0ee6514a6e96583679a25ebc6272b1515305443f800cf05230555e3e3ef39763",
+    "saved_utc": "2026-12-20 06:47:28",
+    "bytes": 35273
+  },
+  "codyghmis": {
+    "file": "sources/codyghmis.txt",
+    "sha256": "45712745ac7b4bc2ad8e72d7628483fc7beb17e7a35b558068c3320b670808ab",
+    "saved_utc": "2026-12-20 06:46:55",
+    "bytes": 10985
+  },
+  "cod23": {
+    "file": "sources/cod23.txt",
+    "sha256": "2f8c1ac8e59383ab69d3d2f2b0d655f6be9ce89f899a2771db0f7abcb2ecbea5",
+    "saved_utc": "2026-12-20 06:47:32",
+    "bytes": 5808
+  },
+  "cody23embed": {
+    "file": "sources/cody23embed.txt",
+    "sha256": "13f2e4f604e8272d8435232b59d081272d1f8f5abf5b48a0cfb2f6dfc7269752",
+    "saved_utc": "2026-12-20 06:48:34",
+    "bytes": 1301
+  },
+  "cod24": {
+    "file": "sources/cod24.txt",
+    "sha256": "9df2a12f058ad1ac83d44e0856e6eea6f9ff8290ea5135f4f613f63c461d9201",
+    "saved_utc": "2026-12-20 06:47:32",
+    "bytes": 2389
+  },
+  "cody24embed": {
+    "file": "sources/cody24embed.txt",
+    "sha256": "1fb822eade9a511ff8663f154173db54e141e02209a9a53079d2d56a3b7fb6b6",
+    "saved_utc": "2026-12-20 06:48:34",
+    "bytes": 1052
+  },
+  "codycomments265": {
+    "file": "sources/codycomments265.txt",
+    "sha256": "aa0d5a6d95f40c73c3db332ed476603cee085a7fba350f3861fbccbf30f0cab4",
+    "saved_utc": "2026-12-20 06:47:29",
+    "bytes": 8004
+  },
+  "corigithub": {
+    "file": "sources/corigithub.txt",
+    "sha256": "c9938edecb99d754b2d039ac9eec320a94c769b6a6417921e2dcbef9e2fe01a0",
+    "saved_utc": "2026-12-20 06:49:11",
+    "bytes": 79
+  },
+  "orixthree": {
+    "file": "sources/orixthree.txt",
+    "sha256": "c9938edecb99d754b2d039ac9eec320a94c769b6a6417921e2dcbef9e2fe01a0",
+    "saved_utc": "2026-12-20 06:49:11",
+    "bytes": 79
+  },
+  "orixwiki": {
+    "file": "sources/orixwiki.txt",
+    "sha256": "c9938edecb99d754b2d039ac9eec320a94c769b6a6417921e2dcbef9e2fe01a0",
+    "saved_utc": "2026-12-20 06:49:11",
+    "bytes": 79
+  },
+  "codyXori": {
+    "file": "sources/codyXori.txt",
+    "sha256": "c9938edecb99d754b2d039ac9eec320a94c769b6a6417921e2dcbef9e2fe01a0",
+    "saved_utc": "2026-12-20 06:48:04",
+    "bytes": 79
+  },
+  "oriXcody": {
+    "file": "sources/oriXcody.txt",
+    "sha256": "c9938edecb99d754b2d039ac9eec320a94c769b6a6417921e2dcbef9e2fe01a0",
+    "saved_utc": "2026-12-20 06:48:04",
+    "bytes": 79
+  },
+  "ghhrchistory": {
+    "file": "sources/ghhrchistory.txt",
+    "sha256": "23ba4f44fb10f2527d66cb5ea4706f87e689eddc873fc22378542b71fd586d98",
+    "saved_utc": "2026-12-20 06:48:34",
+    "bytes": 19763
+  },
+  "H-17274839": {
+    "file": "sources/H-17274839.txt",
+    "sha256": "76fe50cc538cec37c0d16d74ad01f519ee714dd0c2962c0c16e7ce0e43e68a26",
+    "saved_utc": "2026-12-20 06:48:52",
+    "bytes": 43700
+  },
+  "H-ac2ee1fb": {
+    "file": "sources/H-ac2ee1fb.txt",
+    "sha256": "3294d8f4840f294ae2e341dc8daa6147877e8b7f046a7a17273cce3b8878f700",
+    "saved_utc": "2026-12-20 06:48:52",
+    "bytes": 43462
+  },
+  "H-49f1060b": {
+    "file": "sources/H-49f1060b.txt",
+    "sha256": "c690e7a4a7cf0ce9b85c7ab5e45529bdf0af26b7597cbfa7f3a101bfe1fdf146",
+    "saved_utc": "2026-12-20 06:48:52",
+    "bytes": 43540
+  },
+  "H-fd73cacd": {
+    "file": "sources/H-fd73cacd.txt",
+    "sha256": "e6be96a7cb3943f5b1431ad2ec592b5c0ca9096fb8526187f2e2f8a121358320",
+    "saved_utc": "2026-12-20 06:48:52",
+    "bytes": 62702
+  },
+  "H-dbbfe32a": {
+    "file": "sources/H-dbbfe32a.txt",
+    "sha256": "b59c74dafddb74f236404db6a45546622bc1927efa140fb313dc5c37fd5abecd",
+    "saved_utc": "2026-12-20 06:48:52",
+    "bytes": 63845
+  },
+  "H-6496877d": {
+    "file": "sources/H-6496877d.txt",
+    "sha256": "9196a5ce951de977f31d5b607ef41d2a49244df63793ec9e832a71731705a969",
+    "saved_utc": "2026-12-20 06:48:52",
+    "bytes": 63828
+  },
+  "H-sourceHRC": {
+    "file": "sources/H-sourceHRC.txt",
+    "sha256": "241dc6411fe9dca5ad924c5731744d7835d527d674229a950a4667a063db4949",
+    "saved_utc": "2026-12-20 06:48:52",
+    "bytes": 218055
+  },
+  "clip.mp4": {
+    "file": "sources/clip.mp4",
+    "sha256": "d57d1b40c8fe1f4457071270dea77dc0ef81df11204823047c96c55ff492614a",
+    "saved_utc": "2026-12-20 06:31:03",
+    "bytes": 3586338
+  },
+  "2134462440645808482.json": {
+    "file": "sources/2134462440645808482.json",
+    "sha256": "e19982bd93326d49619d164d0274ddc9583a0940c42bd9ac57de8dfa4a86a157",
+    "saved_utc": "2026-12-20 06:25:49",
+    "bytes": 5825
+  },
+  "embed2134462440645808482": {
+    "file": "sources/embed2134462440645808482.txt",
+    "sha256": "73845ebfa87bf674e4c91dcd7521e9577efce22c072ef23eba8ebb8bb41df127",
+    "saved_utc": "2026-12-20 06:31:03",
+    "bytes": 1137
+  },
+  "code.jpg": {
+    "file": "sources/code.jpg",
+    "sha256": "1dd610070cc3e6bdda88dbc3b5c0811a8e9fa11e8a4344a4abfedc3ed58ee65b",
+    "saved_utc": "2026-12-20 06:30:02",
+    "bytes": 167107
+  },
+  "2134462444299014165.json": {
+    "file": "sources/2134462444299014165.json",
+    "sha256": "637a34bf54fb95cbe4f626645f30fe52651b33619a9d0539a98c85b9a37b12d4",
+    "saved_utc": "2026-12-20 06:29:29",
+    "bytes": 3153
+  },
+  "embed2134462444299014165": {
+    "file": "sources/embed2134462444299014165.txt",
+    "sha256": "45ae58999c1148366db30536d04b24a82389185e781bcf0914ac5c757c1e9d5e",
+    "saved_utc": "2026-12-20 06:31:03",
+    "bytes": 1190
+  },
+  "2134462446911807750.json": {
+    "file": "sources/2134462446911807750.json",
+    "sha256": "d57d702d4f13aeac4bbb32079b6fcf4c2f7ba3116ffcd223b0cfbbccdcd28109",
+    "saved_utc": "2026-12-20 06:29:32",
+    "bytes": 2340
+  },
+  "embed2134462446911807750": {
+    "file": "sources/embed2134462446911807750.txt",
+    "sha256": "1ccdf22d07fad3913a09295226fb85db04a80f542a5cd9f65ce2d69d04f5fead",
+    "saved_utc": "2026-12-20 06:31:03",
+    "bytes": 970
+  },
+  "2134486833870553179.json": {
+    "file": "sources/2134486833870553179.json",
+    "sha256": "10c050897558acf096e4b05ff039ea0938b899c4dad9428c74cfd49ba62da8b2",
+    "saved_utc": "2026-12-20 06:29:32",
+    "bytes": 7947
+  },
+  "embed2134486833870553179": {
+    "file": "sources/embed2134486833870553179.txt",
+    "sha256": "a790f0b69fd1b75fab4e67a50484e20de74991aa7c6a9fc0b786a63ce413550f",
+    "saved_utc": "2026-12-20 06:31:03",
+    "bytes": 985
+  },
+  "2134492454183207004.json": {
+    "file": "sources/2134492454183207004.json",
+    "sha256": "7e7c7e74b53fc70f3cb82d907ae9a79c00be796be7250697f558ba86e0df2714",
+    "saved_utc": "2026-12-20 06:29:29",
+    "bytes": 4182
+  },
+  "embed2134492454183207004": {
+    "file": "sources/embed2134492454183207004.txt",
+    "sha256": "a9ad8f2e9e4dad67f24d1e49741ef9aadaa1a572ce1392cc0537efb8f042d9c2",
+    "saved_utc": "2026-12-20 06:31:03",
+    "bytes": 869
+  },
+  "br0.jpg": {
+    "file": "sources/br0.jpg",
+    "sha256": "5dffc8abc05fc560e8a9e0ff72a1958e16ed60667d58a0be09375e43a4cafb99",
+    "saved_utc": "2026-12-20 06:31:03",
+    "bytes": 98565
+  },
+  "2134493298307801144.json": {
+    "file": "sources/2134493298307801144.json",
+    "sha256": "3ca19fed43211cc91e20900dcd850255bfa59bac25ac47329b0d8d6301ecece9",
+    "saved_utc": "2026-12-20 06:25:51",
+    "bytes": 4821
+  },
+  "2134494067249631692.json": {
+    "file": "sources/2134494067249631692.json",
+    "sha256": "94d201daeb286b69dd99108c432bb15585e5adc466feaed0100267dd7576b82e",
+    "saved_utc": "2026-12-20 06:25:48",
+    "bytes": 2734
+  },
+  "2134494394715672651.json": {
+    "file": "sources/2134494394715672651.json",
+    "sha256": "95b41bd3390ff1d4c82206f215824978c8e7be36afe7bbfec05e57fab047a35f",
+    "saved_utc": "2026-12-20 06:25:48",
+    "bytes": 4778
+  },
+  "2134503243929764269.json": {
+    "file": "sources/2134503243929764269.json",
+    "sha256": "b69ba4da7c87596e10ef8fbdefd373489d9975375bb48772ae513338c4ac14cd",
+    "saved_utc": "2026-12-20 06:25:49",
+    "bytes": 1608
+  },
+  "2134504310407123271.json": {
+    "file": "sources/2134504310407123271.json",
+    "sha256": "db7e8fa89ae7869605c196c7c1097ccf6767b90dba17ea1cd40b4bdc1f32e6cf",
+    "saved_utc": "2026-12-20 06:29:29",
+    "bytes": 1797
+  },
+  "2134512826505187362.json": {
+    "file": "sources/2134512826505187362.json",
+    "sha256": "ab3a5bbaf4ad7883f44db4505825481a5c0808087e072a449d0d822c5c010416",
+    "saved_utc": "2026-12-20 06:29:29",
+    "bytes": 1959
+  },
+  "2134520216466166231.json": {
+    "file": "sources/2134520216466166231.json",
+    "sha256": "2d8a2cbfb2d503ddceb735f723d83a8b4a87cc493fef8d58a84b38bc748a1cf9",
+    "saved_utc": "2026-12-20 06:29:29",
+    "bytes": 1654
+  },
+  "extra2134488993857519872.json": {
+    "file": "sources/extra2134488993857519872.json",
+    "sha256": "3f0df7f34ba0beaf3b03ec75cc3c81ae8064740ae1d07f7290f3989414ff3d64",
+    "saved_utc": "2026-12-20 06:31:41",
+    "bytes": 1210
+  },
+  "extra2134492708278350244.json": {
+    "file": "sources/extra2134492708278350244.json",
+    "sha256": "34f7e7a3733d5cbf8ebb39686cd7ca2e355a4a9e005a241d693c31e3f036de64",
+    "saved_utc": "2026-12-20 06:31:41",
+    "bytes": 1348
+  },
+  "extra2134498121883193514.json": {
+    "file": "sources/extra2134498121883193514.json",
+    "sha256": "de56db6dfbb911067efd6833af26b86467b9c99bddc85553966870f9c325f26a",
+    "saved_utc": "2026-12-20 06:31:41",
+    "bytes": 2079
+  },
+  "extra2134516103217066033.json": {
+    "file": "sources/extra2134516103217066033.json",
+    "sha256": "25690c730f8142bd72e590e3ccbf06edee58c5b918132fe1142d1a8aadbaf243",
+    "saved_utc": "2026-12-20 06:31:43",
+    "bytes": 1560
+  },
+  "jxhtml": {
+    "file": "sources/jxhtml.txt",
+    "sha256": "3cbaa1d5f16bf661ed07930ba5250ad9000471c637fffa70321d685b46d1c13f",
+    "saved_utc": "2026-12-20 06:28:48",
+    "bytes": 176017
+  },
+  "juser": {
+    "file": "sources/juser.txt",
+    "sha256": "565f5388757ff01535dd2bb0be3980beaf6e7cb65e08d1243dff32b4e083cb6b",
+    "saved_utc": "2026-12-20 06:28:53",
+    "bytes": 9241
+  },
+  "jchris": {
+    "file": "sources/jchris.txt",
+    "sha256": "94be755cf7f2f01f8aab962c2a7463802feef4c75476ff1c49d207427861c919",
+    "saved_utc": "2026-12-20 06:28:52",
+    "bytes": 5581
+  },
+  "html2134486833870553179": {
+    "file": "sources/html2134486833870553179.txt",
+    "sha256": "8c96a8e0ed6889a56535f618e0ccdf98d6c382417c334e4c307f550b5947ed13",
+    "saved_utc": "2026-12-20 06:31:37",
+    "bytes": 165853
+  },
+  "html2134462444299014165": {
+    "file": "sources/html2134462444299014165.txt",
+    "sha256": "0af60d408b8fa2098a161837cb2e7cffc15cc774b084304b123c9fbff7cff4ef",
+    "saved_utc": "2026-12-20 06:31:37",
+    "bytes": 175115
+  },
+  "codyembed1": {
+    "file": "sources/codyembed1.txt",
+    "sha256": "5b7e1c06cd800adb71bc951e0dac48dbd1c4d561d85d57072a6c96e5f1d3bc92",
+    "saved_utc": "2026-12-20 06:46:56",
+    "bytes": 1040
+  },
+  "codyembed2": {
+    "file": "sources/codyembed2.txt",
+    "sha256": "3860356d43384378e800253ef0c91541a3e56563dbfee6b4e9a90d259f41912a",
+    "saved_utc": "2026-12-20 06:46:57",
+    "bytes": 939
+  },
+  "codyembed3": {
+    "file": "sources/codyembed3.txt",
+    "sha256": "5b90baae25a325e309f4b60be6ed9b09804fa55014e8d61678c8ec27d6288134",
+    "saved_utc": "2026-12-20 06:46:57",
+    "bytes": 784
+  },
+  "xpostid": {
+    "file": "sources/xpostid.txt",
+    "sha256": "2960c30c07ea7377eef447f9f3741d46db367a94957280c59a58db6e943d977e",
+    "saved_utc": "2026-12-20 06:49:12",
+    "bytes": 233788
+  },
+  "br11kembed": {
+    "file": "sources/br11kembed.txt",
+    "sha256": "41677c09dc038ab4a161a88a027a0c408f48288e913453e351d0f778319198c1",
+    "saved_utc": "2026-12-20 06:49:11",
+    "bytes": 1103
+  },
+  "chrisembed": {
+    "file": "sources/chrisembed.txt",
+    "sha256": "a7d0b28388b14071ac48de0b1ca3f0da1a930a431f538a214be5660e19ad1fba",
+    "saved_utc": "2026-12-20 06:49:12",
+    "bytes": 774
+  },
+  "xhelptext": {
+    "file": "sources/xhelptext.txt",
+    "sha256": "c6d91f999c7ced9bb83b7f95bbc6086d41673da0a42c5e5950a72f8c22c453a7",
+    "saved_utc": "2026-12-20 06:48:37",
+    "bytes": 2962
+  },
+  "entway": {
+    "file": "sources/entway.txt",
+    "sha256": "108f2dae6bfaf99c7a46e618a530722deef1bdd3531e64b6cec2f10c6245f2e7",
+    "saved_utc": "2026-12-20 06:59:50",
+    "bytes": 246448
+  },
+  "entgh": {
+    "file": "sources/entgh.txt",
+    "sha256": "93959859048ce01c1742d0af2f3a43dcfcd921b32c46d784394ccb83ff64afbe",
+    "saved_utc": "2026-12-20 07:00:09",
+    "bytes": 209766
+  },
+  "entoldreadme": {
+    "file": "sources/entoldreadme.txt",
+    "sha256": "c1f58606aff9d320a2b3d74883954ad4035a129ff3b9a554ac2fbeed78c1dbcb",
+    "saved_utc": "2026-12-20 07:01:50",
+    "bytes": 1993
+  },
+  "entoldcargo": {
+    "file": "sources/entoldcargo.txt",
+    "sha256": "edff8e89d3ccb0bbc4ddc4b3d715ec6da612294186cce6877b82fcf87d913072",
+    "saved_utc": "2026-12-20 07:01:14",
+    "bytes": 355
+  },
+  "entoldrust": {
+    "file": "sources/entoldrust.txt",
+    "sha256": "c30ddb79c45671ad2b23f37cff9a035b4fecba8849e77b26e1412388ffad174d",
+    "saved_utc": "2026-12-20 07:01:14",
+    "bytes": 7390
+  },
+  "entcon": {
+    "file": "sources/entcon.txt",
+    "sha256": "40c9bd100d5450c391924bfef5689921e52555067aa82c54605e5c7cb1f4641f",
+    "saved_utc": "2026-12-20 06:59:49",
+    "bytes": 1954
+  },
+  "entpr": {
+    "file": "sources/entpr.txt",
+    "sha256": "64e35bc2fb460595a9126c870d58eba38583d36388570ba23fd0f26c7b62339c",
+    "saved_utc": "2026-12-20 07:00:08",
+    "bytes": 200219
+  },
+  "entpulls": {
+    "file": "sources/entpulls.txt",
+    "sha256": "f4f4f56824260bb5fa6dfdc83d87b02952fa74a5da2bbaa227309b9f3e4f38c7",
+    "saved_utc": "2026-12-20 06:59:49",
+    "bytes": 31428
+  },
+  "entorepo": {
+    "file": "sources/entorepo.txt",
+    "sha256": "0141fd6ae00ae2103acc04ee09355a507767c15207c469c26dcf074b623d7725",
+    "saved_utc": "2026-12-20 07:00:52",
+    "bytes": 208561
+  },
+  "entmerge": {
+    "file": "sources/entmerge.txt",
+    "sha256": "f6c32d2349c20313e0418e0a522ce5816ee7815d1bdb3647ac20cad692476345",
+    "saved_utc": "2026-12-20 07:00:31",
+    "bytes": 172983
+  },
+  "entdiff": {
+    "file": "sources/entdiff.txt",
+    "sha256": "b47a10b004c1ed984f9b53a48b24db1462310c665002ceb11f08160369d8cee0",
+    "saved_utc": "2026-12-20 07:00:09",
+    "bytes": 35586
+  },
+  "entoldhtml": {
+    "file": "sources/entoldhtml.txt",
+    "sha256": "6bc2777b48428f8439193d78ab79b973e6467ed4095cf2a367bd9fe18e9e8bb7",
+    "saved_utc": "2026-12-20 07:00:31",
+    "bytes": 34549
+  },
+  "entchange": {
+    "file": "sources/entchange.txt",
+    "sha256": "7729ffe8266ff9e9b155b183cbdc0ae38895de62f110c87cc5c96ca99da37fc3",
+    "saved_utc": "2026-12-20 07:00:51",
+    "bytes": 264801
+  },
+  "entdigrenamed": {
+    "file": "sources/entdigrenamed.txt",
+    "sha256": "fbd2d48984a546f9c2e4f6c5d423f62fa2131c39f0af20fa3feb5d7cdcc01262",
+    "saved_utc": "2026-12-20 07:01:15",
+    "bytes": 36854
+  },
+  "entpathhist": {
+    "file": "sources/entpathhist.txt",
+    "sha256": "880c7638402829bc0c52beb6fa5544b96f76e0dc3fd38e809d4bc31116926f20",
+    "saved_utc": "2026-12-20 07:00:31",
+    "bytes": 163183
+  },
+  "entdigitalhist": {
+    "file": "sources/entdigitalhist.txt",
+    "sha256": "42b872212c2bf7310a8795689e9dbbcf32e4b5df55191dd64480c023caf033f5",
+    "saved_utc": "2026-12-20 07:01:14",
+    "bytes": 154502
+  },
+  "entdigital": {
+    "file": "sources/entdigital.txt",
+    "sha256": "fbd2d48984a546f9c2e4f6c5d423f62fa2131c39f0af20fa3feb5d7cdcc01262",
+    "saved_utc": "2026-12-20 07:01:14",
+    "bytes": 36854
+  },
+  "entdeployed": {
+    "file": "sources/entdeployed.txt",
+    "sha256": "a37ad8348b44f7333950cb23b14d58be8f78b8258938d9dc5b7ab37947077de9",
+    "saved_utc": "2026-12-20 07:01:14",
+    "bytes": 3628
+  },
+  "entdigitalpage": {
+    "file": "sources/entdigitalpage.txt",
+    "sha256": "ccd61cdfdf7afdc213263011f29ff4ed8504b1fd6334ca8e1b10a97a9718427e",
+    "saved_utc": "2026-12-20 07:01:14",
+    "bytes": 7793
+  },
+  "entchangelog": {
+    "file": "sources/entchangelog.txt",
+    "sha256": "fba346f350fa036b773a3e8bc4cd92da6bd14350e0c44e1e1b0b7e54887a98eb",
+    "saved_utc": "2026-12-20 07:01:50",
+    "bytes": 211708
+  },
+  "entnov": {
+    "file": "sources/entnov.txt",
+    "sha256": "d83765d1e8e573ba4844d1c46634a2b42995b2fba41591c07d42cad944bda7bc",
+    "saved_utc": "2026-12-20 07:00:09",
+    "bytes": 734707
+  },
+  "entwiki0vis": {
+    "file": "sources/entwiki0vis.txt",
+    "sha256": "c647891a74b93a3e64e8d6785df6b78cf777166b70db7d1e5beb121f9210eb9c",
+    "saved_utc": "2026-12-20 07:01:50",
+    "bytes": 212
+  },
+  "entvista": {
+    "file": "sources/entvista.txt",
+    "sha256": "71ad8f67226e16a681091045ec81b27279ae026f4cb0bd151ecb7f304d9e89d8",
+    "saved_utc": "2026-12-20 07:00:32",
+    "bytes": 30466
+  },
+  "rgearly": {
+    "file": "sources/rgearly.txt",
+    "sha256": "9a8bdb935e9e8e3f8b96f3325cfdd0fa521bbae0e30f0f039f3e7c0fd54de618",
+    "saved_utc": "2026-12-20 07:07:29",
+    "bytes": 173058
+  },
+  "rgent24": {
+    "file": "sources/rgent24.txt",
+    "sha256": "d3f9ff506243c66345a8d083b1320c670495f6b2a86522dc809a80dd5783479f",
+    "saved_utc": "2026-12-20 07:06:58",
+    "bytes": 175390
+  },
+  "rgcommit": {
+    "file": "sources/rgcommit.txt",
+    "sha256": "1a103247ad18422870624cb64e2d2d4b05c1133dbc7ccc4cdd598c5c83847b26",
+    "saved_utc": "2026-12-20 07:06:04",
+    "bytes": 186910
+  },
+  "rglock": {
+    "file": "sources/rglock.txt",
+    "sha256": "e7539e9da2782e5759ddd0da9ae2285fd7084186b69c2a81aee4bab96c4ccda5",
+    "saved_utc": "2026-12-20 07:07:27",
+    "bytes": 58390
+  },
+  "entpages": {
+    "file": "sources/entpages.txt",
+    "sha256": "316a962cffafbd0452cc99ff1f6669a36067b436abd0cd44c2d08d93e5d3163d",
+    "saved_utc": "2026-12-20 07:00:52",
+    "bytes": 378718
+  },
+  "rgsecond": {
+    "file": "sources/rgsecond.txt",
+    "sha256": "4be9a2f4d84dc9640384e7a49f7f60bf9e65b2856fec2b3c80172db6c3170620",
+    "saved_utc": "2026-12-20 07:06:56",
+    "bytes": 369423
+  },
+  "rgthird": {
+    "file": "sources/rgthird.txt",
+    "sha256": "d3c6009bef57d8ad800de1e5f344a007973769c2797e94d159def9bfd12f90fb",
+    "saved_utc": "2026-12-20 07:06:57",
+    "bytes": 363723
+  },
+  "rgfourth": {
+    "file": "sources/rgfourth.txt",
+    "sha256": "609423055bfb909477cfa614f1b4bfb6e39a7f5c14041c74f2f2f5941d224c46",
+    "saved_utc": "2026-12-20 07:06:57",
+    "bytes": 171545
+  },
+  "rgelpr": {
+    "file": "sources/rgelpr.txt",
+    "sha256": "aab2ca85dae1720c1630f6c38f8c882920a46046cf061022235ba8e221dc7e8d",
+    "saved_utc": "2026-12-20 07:07:27",
+    "bytes": 171498
+  },
+  "rgdocsname": {
+    "file": "sources/rgdocsname.txt",
+    "sha256": "4b9e48de0156417777a4aa593ffb4df93e7881dd558ea66fa5afa6d17a26a122",
+    "saved_utc": "2026-12-20 07:06:55",
+    "bytes": 180495
+  }
+}

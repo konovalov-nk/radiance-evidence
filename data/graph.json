@@ -1,0 +1,1522 @@
+{
+  "nodes": {
+    "amit": "Amitābha · HRC",
+    "announce": "X announcement",
+    "april": "Folk · HRC",
+    "baseline": "Baseline hrc.ts",
+    "br": "Reply by @br11k_dev",
+    "bs": "BlockScience",
+    "bsinc": "Block Science, Inc.",
+    "cdirect": "Reply to @br11k_dev",
+    "cfirst": "Reply to @yunqalus",
+    "cgh": "CodyJasonBennett",
+    "clarify": "X clarification",
+    "cody": "Cody Bennett",
+    "cthird": "Reply to @chrismasiero",
+    "cword": "misinformed · GitHub",
+    "cwork": "three-rc",
+    "cx": "X · @CodyBennett",
+    "demo": "Reciprocal HRC demo",
+    "demos": "R-HRC code · Nov 2026",
+    "dep": "Cargo.lock · luisa-compute-rs",
+    "desmos": "Desmos · fad",
+    "digital": "Digital extensions",
+    "dom": "Canvas · Apr 2024",
+    "domain": "orionreed.com",
+    "dsg": "Dynamical Systems Group",
+    "ent": "GitHub · entropylost",
+    "entarchive": "Archived login · entropylost",
+    "folk": "Folk / folkjs",
+    "ghnew": "GitHub · 284992468",
+    "ghold": "GitHub · 33696885",
+    "github": "GitHub · OrionReed",
+    "gitname": "ReversedGravity · Git name",
+    "goto": "GOTO Copenhagen",
+    "handle": "@BlockScience · YouTube",
+    "hrc": "HRC · Freeman / Sannikov / Margel",
+    "ink": "Ink & Switch",
+    "jotb": "J On The Beach",
+    "koi": "KOI / Interlay · 2025",
+    "legacy": "Two earlier videos",
+    "meet": "NPC Denver · 2024",
+    "moment": "Moment HRC Rays",
+    "mz": "Michael Zargham",
+    "notes": "Objects as Reference",
+    "oldsky": "RC · Mar 2026",
+    "orgname": "BlockScience · GitHub",
+    "p2134462440645808482": "@OrionReedOne · 01:34:36",
+    "p2134462444299014165": "@OrionReedOne · 01:34:37",
+    "p2134462446911807750": "@OrionReedOne · 01:34:38",
+    "p2134486833870553179": "@OrionReedOne · 03:11:32",
+    "p2134488993857519872": "@Tiamatsurvivor · 03:20:07",
+    "p2134492389205021019": "Unavailable · …021019",
+    "p2134492454183207004": "@OrionReedOne · 03:33:52",
+    "p2134492708278350244": "@TchiRodu65122 · 03:34:53",
+    "p2134493298307801144": "@br11k_dev · 03:37:13",
+    "p2134494067249631692": "@CodyBennett · 03:40:17",
+    "p2134494394715672651": "@CodyBennett · 03:41:35",
+    "p2134498121883193514": "@benhouston3d · 03:56:23",
+    "p2134503243929764269": "@chrismasiero · 04:16:45",
+    "p2134504310407123271": "@CodyBennett · 04:20:59",
+    "p2134512826505187362": "@UnfleshedO · 04:54:49",
+    "p2134516103217066033": "@anselm_io · 05:07:51",
+    "p2134520216466166231": "@2li4iERS0zSxa · 05:24:11",
+    "paper": "HRC paper · 2025",
+    "pod": "Callstack · 2024",
+    "q2": "Folk JS · Jul 2025",
+    "qr": "QR codes · Mar 2025",
+    "radiance": "GitHub · radiance",
+    "raypr": "PR #1 · Nov 4",
+    "rc": "RC · Sannikov",
+    "rcblog": "Knowledge Networks",
+    "reed": "Orion Reed",
+    "rootamit": "9cd5995 · Nov 6, 2024",
+    "session": "Patchwork · 2026",
+    "sitework": "Block Science role",
+    "sky": "Bluesky · orionreed.com",
+    "skyroot": "Bluesky announcement",
+    "wiki": "radiance.wiki",
+    "x": "X · @OrionReedOne",
+    "ytnew": "YouTube · 2026",
+    "ytold": "YouTube · 2019",
+    "zen": "Zenodo · 2026"
+  },
+  "edges": [
+    {
+      "view": "map",
+      "src": "reed",
+      "dst": "koi",
+      "label": "participant",
+      "refs": [
+        "K3",
+        "K4"
+      ]
+    },
+    {
+      "view": "map",
+      "src": "mz",
+      "dst": "koi",
+      "label": "participant",
+      "refs": [
+        "K3",
+        "K4"
+      ]
+    },
+    {
+      "view": "map",
+      "src": "koi",
+      "dst": "bs",
+      "label": "engineering call",
+      "refs": [
+        "K3",
+        "B16"
+      ]
+    },
+    {
+      "view": "map",
+      "src": "bs",
+      "dst": "dsg",
+      "label": "same GitHub ID",
+      "refs": [
+        "B7",
+        "B8",
+        "B6"
+      ]
+    },
+    {
+      "view": "map",
+      "src": "reed",
+      "dst": "domain",
+      "label": "website",
+      "refs": [
+        "I4",
+        "K6"
+      ]
+    },
+    {
+      "view": "map",
+      "src": "domain",
+      "dst": "x",
+      "label": "links to",
+      "refs": [
+        "I4",
+        "I5"
+      ]
+    },
+    {
+      "view": "map",
+      "src": "domain",
+      "dst": "github",
+      "label": "links to",
+      "refs": [
+        "I4",
+        "I1"
+      ]
+    },
+    {
+      "view": "map",
+      "src": "domain",
+      "dst": "sky",
+      "label": "domain",
+      "refs": [
+        "I4",
+        "I6"
+      ]
+    },
+    {
+      "view": "map",
+      "src": "github",
+      "dst": "wiki",
+      "label": "repository",
+      "refs": [
+        "R2",
+        "R4"
+      ]
+    },
+    {
+      "view": "map",
+      "src": "github",
+      "dst": "radiance",
+      "label": "repository",
+      "refs": [
+        "R8",
+        "R9"
+      ]
+    },
+    {
+      "view": "map",
+      "src": "radiance",
+      "dst": "demo",
+      "label": "published",
+      "refs": [
+        "R11",
+        "R12"
+      ]
+    },
+    {
+      "view": "map",
+      "src": "x",
+      "dst": "announce",
+      "label": "Dec 20",
+      "refs": [
+        "X1"
+      ]
+    },
+    {
+      "view": "map",
+      "src": "announce",
+      "dst": "demo",
+      "label": "follow-up",
+      "refs": [
+        "X2"
+      ]
+    },
+    {
+      "view": "map",
+      "src": "sky",
+      "dst": "demo",
+      "label": "same URL",
+      "refs": [
+        "I8"
+      ]
+    },
+    {
+      "view": "map",
+      "src": "wiki",
+      "dst": "hrc",
+      "label": "credits",
+      "refs": [
+        "R4"
+      ]
+    },
+    {
+      "view": "map",
+      "src": "announce",
+      "dst": "hrc",
+      "label": "names method",
+      "refs": [
+        "X1"
+      ]
+    },
+    {
+      "view": "people",
+      "src": "mz",
+      "dst": "rcblog",
+      "label": "author",
+      "refs": [
+        "K1",
+        "K2"
+      ]
+    },
+    {
+      "view": "people",
+      "src": "reed",
+      "dst": "rcblog",
+      "label": "contributor",
+      "refs": [
+        "K1",
+        "K2"
+      ]
+    },
+    {
+      "view": "people",
+      "src": "reed",
+      "dst": "notes",
+      "label": "author",
+      "refs": [
+        "B13"
+      ]
+    },
+    {
+      "view": "people",
+      "src": "mz",
+      "dst": "notes",
+      "label": "input and review",
+      "refs": [
+        "B13"
+      ]
+    },
+    {
+      "view": "people",
+      "src": "mz",
+      "dst": "meet",
+      "label": "named in title",
+      "refs": [
+        "B14"
+      ]
+    },
+    {
+      "view": "people",
+      "src": "reed",
+      "dst": "meet",
+      "label": "named in title",
+      "refs": [
+        "B14",
+        "I4"
+      ]
+    },
+    {
+      "view": "people",
+      "src": "mz",
+      "dst": "koi",
+      "label": "speaker",
+      "refs": [
+        "K3"
+      ]
+    },
+    {
+      "view": "people",
+      "src": "reed",
+      "dst": "koi",
+      "label": "speaker",
+      "refs": [
+        "K3",
+        "B16"
+      ]
+    },
+    {
+      "view": "people",
+      "src": "koi",
+      "dst": "zen",
+      "label": "later deposit",
+      "refs": [
+        "K4"
+      ]
+    },
+    {
+      "view": "people",
+      "src": "koi",
+      "dst": "bs",
+      "label": "call",
+      "refs": [
+        "K3"
+      ]
+    },
+    {
+      "view": "people",
+      "src": "notes",
+      "dst": "bs",
+      "label": "publisher",
+      "refs": [
+        "B13"
+      ]
+    },
+    {
+      "view": "people",
+      "src": "rcblog",
+      "dst": "bs",
+      "label": "publisher",
+      "refs": [
+        "K1",
+        "K2"
+      ]
+    },
+    {
+      "view": "people",
+      "src": "reed",
+      "dst": "sitework",
+      "label": "former by Aug 7, 2025",
+      "refs": [
+        "K6",
+        "K7"
+      ]
+    },
+    {
+      "view": "people",
+      "src": "bs",
+      "dst": "q2",
+      "label": "newsletter",
+      "refs": [
+        "K5"
+      ]
+    },
+    {
+      "view": "people",
+      "src": "q2",
+      "dst": "folk",
+      "label": "demo",
+      "refs": [
+        "K5"
+      ]
+    },
+    {
+      "view": "people",
+      "src": "reed",
+      "dst": "folk",
+      "label": "coauthor",
+      "refs": [
+        "I10",
+        "K5"
+      ]
+    },
+    {
+      "view": "block",
+      "src": "notes",
+      "dst": "handle",
+      "label": "links to",
+      "refs": [
+        "B13"
+      ]
+    },
+    {
+      "view": "block",
+      "src": "handle",
+      "dst": "ytold",
+      "label": "Sep 28, 2026",
+      "refs": [
+        "B1",
+        "B2"
+      ]
+    },
+    {
+      "view": "block",
+      "src": "handle",
+      "dst": "ytnew",
+      "label": "Dec 20, 2026",
+      "refs": [
+        "B4"
+      ]
+    },
+    {
+      "view": "block",
+      "src": "ytold",
+      "dst": "dsg",
+      "label": "current name",
+      "refs": [
+        "B3"
+      ]
+    },
+    {
+      "view": "block",
+      "src": "ytold",
+      "dst": "legacy",
+      "label": "unlisted",
+      "refs": [
+        "B15",
+        "B16"
+      ]
+    },
+    {
+      "view": "block",
+      "src": "ytold",
+      "dst": "ytnew",
+      "label": "planned archive",
+      "refs": [
+        "B5",
+        "B4"
+      ]
+    },
+    {
+      "view": "block",
+      "src": "dsg",
+      "dst": "bsinc",
+      "label": "trade name",
+      "refs": [
+        "B6",
+        "B12"
+      ]
+    },
+    {
+      "view": "block",
+      "src": "orgname",
+      "dst": "ghold",
+      "label": "May 31, 2025",
+      "refs": [
+        "B7"
+      ]
+    },
+    {
+      "view": "block",
+      "src": "orgname",
+      "dst": "ghnew",
+      "label": "Dec 20, 2026",
+      "refs": [
+        "B10"
+      ]
+    },
+    {
+      "view": "block",
+      "src": "ghold",
+      "dst": "dsg",
+      "label": "Aug 25, 2026",
+      "refs": [
+        "B8",
+        "B9",
+        "B11"
+      ]
+    },
+    {
+      "view": "block",
+      "src": "mz",
+      "dst": "dsg",
+      "label": "CV",
+      "refs": [
+        "B12"
+      ]
+    },
+    {
+      "view": "accounts",
+      "src": "reed",
+      "dst": "domain",
+      "label": "website",
+      "refs": [
+        "I4",
+        "K6"
+      ]
+    },
+    {
+      "view": "accounts",
+      "src": "domain",
+      "dst": "github",
+      "label": "2025 link",
+      "refs": [
+        "I4"
+      ]
+    },
+    {
+      "view": "accounts",
+      "src": "domain",
+      "dst": "sky",
+      "label": "2025 link",
+      "refs": [
+        "I4",
+        "I6"
+      ]
+    },
+    {
+      "view": "accounts",
+      "src": "domain",
+      "dst": "x",
+      "label": "2025 link",
+      "refs": [
+        "I4"
+      ]
+    },
+    {
+      "view": "accounts",
+      "src": "github",
+      "dst": "x",
+      "label": "2023 link",
+      "refs": [
+        "I1",
+        "I2"
+      ]
+    },
+    {
+      "view": "accounts",
+      "src": "x",
+      "dst": "dom",
+      "label": "ID 2858238545",
+      "refs": [
+        "I3"
+      ]
+    },
+    {
+      "view": "accounts",
+      "src": "x",
+      "dst": "qr",
+      "label": "ID 2858238545",
+      "refs": [
+        "I5"
+      ]
+    },
+    {
+      "view": "accounts",
+      "src": "x",
+      "dst": "announce",
+      "label": "ID 2858238545",
+      "refs": [
+        "X1"
+      ]
+    },
+    {
+      "view": "accounts",
+      "src": "sky",
+      "dst": "oldsky",
+      "label": "Mar 31",
+      "refs": [
+        "I7"
+      ]
+    },
+    {
+      "view": "accounts",
+      "src": "sky",
+      "dst": "skyroot",
+      "label": "01:30 UTC",
+      "refs": [
+        "I8",
+        "I9"
+      ]
+    },
+    {
+      "view": "accounts",
+      "src": "skyroot",
+      "dst": "demo",
+      "label": "URL",
+      "refs": [
+        "I8"
+      ]
+    },
+    {
+      "view": "accounts",
+      "src": "announce",
+      "dst": "demo",
+      "label": "URL in reply",
+      "refs": [
+        "X2"
+      ]
+    },
+    {
+      "view": "accounts",
+      "src": "github",
+      "dst": "radiance",
+      "label": "code",
+      "refs": [
+        "R8",
+        "R11"
+      ]
+    },
+    {
+      "view": "accounts",
+      "src": "radiance",
+      "dst": "demo",
+      "label": "GitHub Pages",
+      "refs": [
+        "R11"
+      ]
+    },
+    {
+      "view": "tech",
+      "src": "reed",
+      "dst": "folk",
+      "label": "project",
+      "refs": [
+        "K5",
+        "I10"
+      ]
+    },
+    {
+      "view": "tech",
+      "src": "folk",
+      "dst": "april",
+      "label": "Mar–Jul",
+      "refs": [
+        "R5",
+        "R6",
+        "R7"
+      ]
+    },
+    {
+      "view": "tech",
+      "src": "april",
+      "dst": "radiance",
+      "label": "reported port",
+      "refs": [
+        "R8"
+      ]
+    },
+    {
+      "view": "tech",
+      "src": "radiance",
+      "dst": "demos",
+      "label": "variant",
+      "refs": [
+        "R9",
+        "R10"
+      ]
+    },
+    {
+      "view": "tech",
+      "src": "demos",
+      "dst": "demo",
+      "label": "deployment",
+      "refs": [
+        "R11",
+        "R12"
+      ]
+    },
+    {
+      "view": "tech",
+      "src": "github",
+      "dst": "wiki",
+      "label": "repository",
+      "refs": [
+        "R2"
+      ]
+    },
+    {
+      "view": "tech",
+      "src": "wiki",
+      "dst": "rc",
+      "label": "credits creator",
+      "refs": [
+        "R3"
+      ]
+    },
+    {
+      "view": "tech",
+      "src": "wiki",
+      "dst": "paper",
+      "label": "credits all three",
+      "refs": [
+        "R4"
+      ]
+    },
+    {
+      "view": "tech",
+      "src": "paper",
+      "dst": "rc",
+      "label": "cites",
+      "refs": [
+        "R1"
+      ]
+    },
+    {
+      "view": "tech",
+      "src": "announce",
+      "dst": "hrc",
+      "label": "descendant",
+      "refs": [
+        "X1"
+      ]
+    },
+    {
+      "view": "tech",
+      "src": "announce",
+      "dst": "demo",
+      "label": "code in reply",
+      "refs": [
+        "X2",
+        "X3"
+      ]
+    },
+    {
+      "view": "tech",
+      "src": "clarify",
+      "dst": "announce",
+      "label": "quote 03:11",
+      "refs": [
+        "X4",
+        "X5"
+      ]
+    },
+    {
+      "view": "tech",
+      "src": "br",
+      "dst": "announce",
+      "label": "reply 03:37",
+      "refs": [
+        "X6"
+      ]
+    },
+    {
+      "view": "tech",
+      "src": "br",
+      "dst": "wiki",
+      "label": "links to",
+      "refs": [
+        "X6",
+        "R3"
+      ]
+    },
+    {
+      "view": "tech",
+      "src": "br",
+      "dst": "paper",
+      "label": "links to",
+      "refs": [
+        "X6",
+        "R1"
+      ]
+    },
+    {
+      "view": "tech",
+      "src": "hrc",
+      "dst": "paper",
+      "label": "described in",
+      "refs": [
+        "R1"
+      ]
+    },
+    {
+      "view": "map",
+      "src": "cdirect",
+      "dst": "br",
+      "label": "reply",
+      "refs": [
+        "T2"
+      ]
+    },
+    {
+      "view": "map",
+      "src": "cx",
+      "dst": "cdirect",
+      "label": "published",
+      "refs": [
+        "T2",
+        "C10"
+      ]
+    },
+    {
+      "view": "cody",
+      "src": "cody",
+      "dst": "pod",
+      "label": "guest",
+      "refs": [
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "view": "cody",
+      "src": "cody",
+      "dst": "cgh",
+      "label": "profile",
+      "refs": [
+        "C1"
+      ]
+    },
+    {
+      "view": "cody",
+      "src": "cgh",
+      "dst": "cx",
+      "label": "links to",
+      "refs": [
+        "C1",
+        "C10"
+      ]
+    },
+    {
+      "view": "cody",
+      "src": "cgh",
+      "dst": "cword",
+      "label": "2024–2025",
+      "refs": [
+        "C7",
+        "C8",
+        "C9"
+      ]
+    },
+    {
+      "view": "cody",
+      "src": "cgh",
+      "dst": "cwork",
+      "label": "repository",
+      "refs": [
+        "C6",
+        "C12"
+      ]
+    },
+    {
+      "view": "cody",
+      "src": "cwork",
+      "dst": "rc",
+      "label": "implements",
+      "refs": [
+        "C4",
+        "C6",
+        "C11"
+      ]
+    },
+    {
+      "view": "cody",
+      "src": "cx",
+      "dst": "rc",
+      "label": "2025 demo",
+      "refs": [
+        "C5"
+      ]
+    },
+    {
+      "view": "cody",
+      "src": "cx",
+      "dst": "cdirect",
+      "label": "03:41:35",
+      "refs": [
+        "T2",
+        "T4"
+      ]
+    },
+    {
+      "view": "cody",
+      "src": "cx",
+      "dst": "cthird",
+      "label": "04:20:59",
+      "refs": [
+        "T3"
+      ]
+    },
+    {
+      "view": "cody",
+      "src": "cdirect",
+      "dst": "cfirst",
+      "label": "quote",
+      "refs": [
+        "T1",
+        "T2"
+      ]
+    },
+    {
+      "view": "cody",
+      "src": "cfirst",
+      "dst": "paper",
+      "label": "links to",
+      "refs": [
+        "T1",
+        "R1"
+      ]
+    },
+    {
+      "view": "cody",
+      "src": "cdirect",
+      "dst": "br",
+      "label": "reply after 4m 21s",
+      "refs": [
+        "T2",
+        "X6"
+      ]
+    },
+    {
+      "view": "cody",
+      "src": "br",
+      "dst": "paper",
+      "label": "links to",
+      "refs": [
+        "X6"
+      ]
+    },
+    {
+      "view": "events",
+      "src": "cody",
+      "dst": "pod",
+      "label": "guest",
+      "refs": [
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "view": "events",
+      "src": "cody",
+      "dst": "cgh",
+      "label": "profile name",
+      "refs": [
+        "C1"
+      ]
+    },
+    {
+      "view": "events",
+      "src": "cgh",
+      "dst": "cx",
+      "label": "links to",
+      "refs": [
+        "C1",
+        "C10"
+      ]
+    },
+    {
+      "view": "events",
+      "src": "reed",
+      "dst": "sitework",
+      "label": "former role",
+      "refs": [
+        "I11",
+        "K6"
+      ]
+    },
+    {
+      "view": "events",
+      "src": "reed",
+      "dst": "meet",
+      "label": "2024",
+      "refs": [
+        "B14"
+      ]
+    },
+    {
+      "view": "events",
+      "src": "reed",
+      "dst": "ink",
+      "label": "announcement",
+      "refs": [
+        "I12"
+      ]
+    },
+    {
+      "view": "events",
+      "src": "ink",
+      "dst": "session",
+      "label": "recording",
+      "refs": [
+        "I13"
+      ]
+    },
+    {
+      "view": "events",
+      "src": "reed",
+      "dst": "session",
+      "label": "demo",
+      "refs": [
+        "I13"
+      ]
+    },
+    {
+      "view": "events",
+      "src": "reed",
+      "dst": "goto",
+      "label": "program",
+      "refs": [
+        "I14"
+      ]
+    },
+    {
+      "view": "events",
+      "src": "reed",
+      "dst": "jotb",
+      "label": "talk",
+      "refs": [
+        "I15"
+      ]
+    },
+    {
+      "view": "events",
+      "src": "reed",
+      "dst": "domain",
+      "label": "website",
+      "refs": [
+        "I4"
+      ]
+    },
+    {
+      "view": "events",
+      "src": "domain",
+      "dst": "x",
+      "label": "links to",
+      "refs": [
+        "I4"
+      ]
+    },
+    {
+      "view": "tech",
+      "src": "radiance",
+      "dst": "baseline",
+      "label": "source code",
+      "refs": [
+        "R13",
+        "R15"
+      ]
+    },
+    {
+      "view": "tech",
+      "src": "baseline",
+      "dst": "paper",
+      "label": "§§4.1–4.2, Eqs. 13, 21",
+      "refs": [
+        "R14",
+        "R1"
+      ]
+    },
+    {
+      "view": "thread",
+      "src": "p2134462444299014165",
+      "dst": "p2134462440645808482",
+      "label": "reply",
+      "refs": [
+        "X7"
+      ]
+    },
+    {
+      "view": "thread",
+      "src": "p2134462446911807750",
+      "dst": "p2134462444299014165",
+      "label": "reply",
+      "refs": [
+        "X7"
+      ]
+    },
+    {
+      "view": "thread",
+      "src": "p2134486833870553179",
+      "dst": "p2134462440645808482",
+      "label": "quote",
+      "refs": [
+        "X7"
+      ]
+    },
+    {
+      "view": "thread",
+      "src": "p2134488993857519872",
+      "dst": "p2134486833870553179",
+      "label": "reply",
+      "refs": [
+        "X7"
+      ]
+    },
+    {
+      "view": "thread",
+      "src": "p2134492454183207004",
+      "dst": "p2134462446911807750",
+      "label": "reply",
+      "refs": [
+        "X7"
+      ]
+    },
+    {
+      "view": "thread",
+      "src": "p2134492454183207004",
+      "dst": "p2134486833870553179",
+      "label": "quote",
+      "refs": [
+        "X7"
+      ]
+    },
+    {
+      "view": "thread",
+      "src": "p2134492708278350244",
+      "dst": "p2134486833870553179",
+      "label": "reply",
+      "refs": [
+        "X7"
+      ]
+    },
+    {
+      "view": "thread",
+      "src": "p2134493298307801144",
+      "dst": "p2134462440645808482",
+      "label": "reply",
+      "refs": [
+        "X7"
+      ]
+    },
+    {
+      "view": "thread",
+      "src": "p2134494067249631692",
+      "dst": "p2134492389205021019",
+      "label": "reply",
+      "refs": [
+        "X7"
+      ]
+    },
+    {
+      "view": "thread",
+      "src": "p2134494394715672651",
+      "dst": "p2134493298307801144",
+      "label": "reply",
+      "refs": [
+        "X7"
+      ]
+    },
+    {
+      "view": "thread",
+      "src": "p2134494394715672651",
+      "dst": "p2134494067249631692",
+      "label": "quote",
+      "refs": [
+        "X7"
+      ]
+    },
+    {
+      "view": "thread",
+      "src": "p2134498121883193514",
+      "dst": "p2134462444299014165",
+      "label": "reply",
+      "refs": [
+        "X7"
+      ]
+    },
+    {
+      "view": "thread",
+      "src": "p2134503243929764269",
+      "dst": "p2134494394715672651",
+      "label": "reply",
+      "refs": [
+        "X7"
+      ]
+    },
+    {
+      "view": "thread",
+      "src": "p2134504310407123271",
+      "dst": "p2134503243929764269",
+      "label": "reply",
+      "refs": [
+        "X7"
+      ]
+    },
+    {
+      "view": "thread",
+      "src": "p2134512826505187362",
+      "dst": "p2134493298307801144",
+      "label": "reply",
+      "refs": [
+        "X7"
+      ]
+    },
+    {
+      "view": "thread",
+      "src": "p2134516103217066033",
+      "dst": "p2134486833870553179",
+      "label": "reply",
+      "refs": [
+        "X7"
+      ]
+    },
+    {
+      "view": "thread",
+      "src": "p2134520216466166231",
+      "dst": "p2134493298307801144",
+      "label": "reply",
+      "refs": [
+        "X7"
+      ]
+    },
+    {
+      "view": "map",
+      "src": "ent",
+      "dst": "radiance",
+      "label": "PR #1 merged",
+      "refs": [
+        "E3",
+        "E4",
+        "E5"
+      ]
+    },
+    {
+      "view": "contribution",
+      "src": "github",
+      "dst": "wiki",
+      "label": "first commit",
+      "refs": [
+        "R2",
+        "E2"
+      ]
+    },
+    {
+      "view": "contribution",
+      "src": "wiki",
+      "dst": "amit",
+      "label": "listed by Sep 17",
+      "refs": [
+        "E2"
+      ]
+    },
+    {
+      "view": "contribution",
+      "src": "wiki",
+      "dst": "desmos",
+      "label": "separate tool",
+      "refs": [
+        "E9"
+      ]
+    },
+    {
+      "view": "contribution",
+      "src": "amit",
+      "dst": "paper",
+      "label": "cites",
+      "refs": [
+        "E1",
+        "R1"
+      ]
+    },
+    {
+      "view": "contribution",
+      "src": "ent",
+      "dst": "amit",
+      "label": "owner ID 31631663",
+      "refs": [
+        "E1"
+      ]
+    },
+    {
+      "view": "contribution",
+      "src": "ent",
+      "dst": "raypr",
+      "label": "opened",
+      "refs": [
+        "E4"
+      ]
+    },
+    {
+      "view": "contribution",
+      "src": "github",
+      "dst": "radiance",
+      "label": "merged PR #1",
+      "refs": [
+        "E4"
+      ]
+    },
+    {
+      "view": "contribution",
+      "src": "raypr",
+      "dst": "radiance",
+      "label": "contribution",
+      "refs": [
+        "E3"
+      ]
+    },
+    {
+      "view": "contribution",
+      "src": "raypr",
+      "dst": "moment",
+      "label": "one new file",
+      "refs": [
+        "E5"
+      ]
+    },
+    {
+      "view": "contribution",
+      "src": "moment",
+      "dst": "digital",
+      "label": "renamed Nov 6",
+      "refs": [
+        "E6",
+        "E7"
+      ]
+    },
+    {
+      "view": "contribution",
+      "src": "radiance",
+      "dst": "digital",
+      "label": "visualizer",
+      "refs": [
+        "E7"
+      ]
+    },
+    {
+      "view": "contribution",
+      "src": "radiance",
+      "dst": "demos",
+      "label": "added Nov 19",
+      "refs": [
+        "R9",
+        "E8"
+      ]
+    },
+    {
+      "view": "contribution",
+      "src": "demos",
+      "dst": "demo",
+      "label": "deployment",
+      "refs": [
+        "R11",
+        "R12"
+      ]
+    },
+    {
+      "view": "tech",
+      "src": "ent",
+      "dst": "radiance",
+      "label": "visualizer PR",
+      "refs": [
+        "E3",
+        "E4",
+        "E5"
+      ]
+    },
+    {
+      "view": "tech",
+      "src": "ent",
+      "dst": "amit",
+      "label": "repository owner",
+      "refs": [
+        "E1"
+      ]
+    },
+    {
+      "view": "tech",
+      "src": "wiki",
+      "dst": "amit",
+      "label": "lists",
+      "refs": [
+        "E2"
+      ]
+    },
+    {
+      "view": "tech",
+      "src": "amit",
+      "dst": "paper",
+      "label": "cites",
+      "refs": [
+        "E1"
+      ]
+    },
+    {
+      "view": "gitnames",
+      "src": "entarchive",
+      "dst": "ent",
+      "label": "ID 31631663",
+      "refs": [
+        "E10",
+        "E15"
+      ]
+    },
+    {
+      "view": "gitnames",
+      "src": "ent",
+      "dst": "amit",
+      "label": "repository owner",
+      "refs": [
+        "E1"
+      ]
+    },
+    {
+      "view": "gitnames",
+      "src": "amit",
+      "dst": "rootamit",
+      "label": "initial commit",
+      "refs": [
+        "E11"
+      ]
+    },
+    {
+      "view": "gitnames",
+      "src": "rootamit",
+      "dst": "gitname",
+      "label": "unlinked author",
+      "refs": [
+        "E11",
+        "E14"
+      ]
+    },
+    {
+      "view": "gitnames",
+      "src": "rootamit",
+      "dst": "dep",
+      "label": "dependency",
+      "refs": [
+        "E12"
+      ]
+    },
+    {
+      "view": "gitnames",
+      "src": "dep",
+      "dst": "ent",
+      "label": "URL namespace",
+      "refs": [
+        "E12"
+      ]
+    },
+    {
+      "view": "gitnames",
+      "src": "amit",
+      "dst": "gitname",
+      "label": "109 author fields",
+      "refs": [
+        "E13"
+      ]
+    },
+    {
+      "view": "gitnames",
+      "src": "ent",
+      "dst": "raypr",
+      "label": "linked account",
+      "refs": [
+        "E4",
+        "E5",
+        "E13"
+      ]
+    }
+  ],
+  "views": [
+    [
+      "map",
+      "Overview",
+      "reed",
+      "Select a node or arrow label to see the records behind a connection. Color highlights your selection, not a level of suspicion."
+    ],
+    [
+      "contribution",
+      "entropylost",
+      "raypr",
+      "The owner of the HRC implementation listed in the wiki contributed a ray visualizer to Reed’s repository. Follow the file rename and compare the separate history of Reciprocal HRC."
+    ],
+    [
+      "gitnames",
+      "Git names",
+      "rootamit",
+      "The first commit shows a Git author name, ReversedGravity. Wayback captured the handle entropylost before and after that commit. There is no verified rename in these records."
+    ],
+    [
+      "cody",
+      "Cody Bennett",
+      "cdirect",
+      "At 03:40:17, @CodyBennett replied to @yunqalus. At 03:41:35 the account replied to @br11k_dev, quoting that earlier reply. The records do not reveal the motive or posting method."
+    ],
+    [
+      "events",
+      "Appearances",
+      "session",
+      "Third-party event listings and recordings document both participants’ professional activities. They cannot establish who operated their X accounts on December 20."
+    ],
+    [
+      "people",
+      "Reed and Zargham",
+      "koi",
+      "The sources document a joint presentation and shared work. The sample contains no new joint work after 2025. It does not show whether the two are still in touch."
+    ],
+    [
+      "block",
+      "BlockScience → DSG",
+      "ytold",
+      "The original YouTube channel changed its name. Its old handle now points to a different ID. GitHub shows a similar change. The records do not reveal who administered each account."
+    ],
+    [
+      "accounts",
+      "Profiles",
+      "x",
+      "Matching IDs show that the posts checked for each handle belong to the same account over time. They cannot rule out a change in who had access."
+    ],
+    [
+      "tech",
+      "RC → HRC → R-HRC",
+      "announce",
+      "The original post names HRC but omits the authors’ names. The associated wiki credited them before the discussion. Assessing novelty requires a separate comparison of the algorithms."
+    ],
+    [
+      "thread",
+      "X reply tree",
+      "p2134462440645808482",
+      "Arrows point from replies to their parent posts. Dashed lines indicate quotes. The tree covers only the posts recovered. Select a node to read the text."
+    ]
+  ]
+}
